@@ -122,6 +122,7 @@
 {omega}	U+03C9	ω	GREEK SMALL LETTER OMEGA
 {i\}	U+00EC	ì	LATIN SMALL LETTER I WITH GRAVE
 {saturn}	U+2644	♄	SATURN
+{Saturn}	U+2644	♄	SATURN
 {koren}	U+221A	√	SQUARE ROOT
 {DELTA}	U+0394	Δ	GREEK CAPITAL LETTER DELTA
 {-=}	U+2261	≡	IDENTICAL TO
@@ -130,6 +131,7 @@
 {delta}	U+03B4	δ	GREEK SMALL LETTER DELTA
 {Z %,}	Z,U+0328	Z̨	LATIN CAPITAL LETTER Z + COMBINING OGONEK
 {uran}	U+2645	♅	URANUS
+{Uran}	U+2645	♅	URANUS
 {u)}	U+00FB	û	LATIN SMALL LETTER U WITH CIRCUMFLEX
 {tau}	U+03C4	τ	GREEK SMALL LETTER TAU
 {U/}	U+00DA	Ú	LATIN CAPITAL LETTER U WITH ACUTE
@@ -147,6 +149,7 @@
 {/crta}	-	-	Horizontal LINE (REMOVE)
 {<}	&lt;	&lt;	LESS-THAN SIGN
 {zemlja}	U+2641	♁	EARTH
+{Zemlja}	U+2641	♁	EARTH
 {U}	U+22C3	⋃	N-ARY UNION
 {psi}	U+03C8	ψ	GREEK SMALL LETTER PSI
 {%8}	U+221E	∞	INFINITY
@@ -155,7 +158,7 @@
 {O/}	U+00D3	Ó	LATIN CAPITAL LETTER O WITH ACUTE
 {z %,}	z,U+0328	z̨	LATIN SMALL LETTER Z + COMBINING OGONEK
 {višaj}	U+266F	♯	MUSIC SHARP SIGN
-{oev}	=	???	unknown
+{oev}	U+0153,U+030C	œ̌	LATIN SMALL LIGATURE OE + COMBINING CARON
 {o %,}	U+01EB	ǫ	LATIN SMALL LETTER O WITH OGONEK
 {nižaj}	U+266D	♭	MUSIC FLAT SIGN
 {d,}	U+010F	ď	LATIN SMALL LETTER D WITH CARON
@@ -230,8 +233,8 @@
 {w^}	U+0175	ŵ	LATIN SMALL LETTER W WITH CIRCUMFLEX
 {%w}	=	???	unknown
 {Vodnar1}	=	???	unknown
-{Vodnar}	=	???	unknown
-{Venera}	=	???	unknown
+{Vodnar}	U+2652	♒	AQUARIUS
+{Venera}	U+2640	♀	FEMALE SIGN
 {venera}	U+2640	♀	FEMALE SIGN
 {V.-}	=	???	unknown
 {|v}	U+2193	↓	DOWNWARDS ARROW
@@ -242,72 +245,71 @@
 {u: }	U+00FC	ü	LATIN SMALL LETTER U WITH DIAERESIS
 {u//}	U+0171	ű	LATIN SMALL LETTER U WITH DOUBLE ACUTE
 {u ,}	U+0173	ų	LATIN SMALL LETTER U WITH OGONEK
-{ %u}	=	???	unknown
+{ %u}	U+0020,U+0311	  ̑	SPACE + COMBINING INVERTED BREVE
 {Tehtnica1}	=	???	unknown
-{Tehtnica}	=	???	unknown
+{Tehtnica}	U+264E	♎	LIBRA
 {t-}	t,U+0304	t̄	LATIN SMALL LETTER T + COMBINING MACRON
 {t,}	U+0165	ť	LATIN SMALL LETTER T WITH CARON
 {t .}	U+1E6D	ṭ	LATIN SMALL LETTER T WITH DOT BELOW
 {Strelec1}	=	???	unknown
-{Strelec}	=	???	unknown
-{Sonce}	=	???	unknown
+{Strelec}	U+2650	♐	SAGITTARIUS
+{Sonce}	U+2609	☉	SUN
 {sonce}	U+263C	☼	WHITE SUN WITH RAYS
 {snl}	=	???	unknown
 {s lenis}	=	???	unknown
 {Škorpijon1}	=	???	unknown
-{Škorpijon}	=	???	unknown
+{Škorpijon}	U+264F	♏	SCORPIUS
 {sh}	U+0448	ш	CYRILLIC SMALL LETTER SHA
 {segno2}	=	???	unknown
 {segno1}	=	???	unknown
-{Saturn}	=	???	unknown
 {s asper}	=	???	unknown
 {s-}	s,U+0304	s̄	LATIN SMALL LETTER S + COMBINING MACRON
 {s .}	U+1E63	ṣ	LATIN SMALL LETTER S WITH DOT BELOW
 {#s}	U+222B	∫	INTEGRAL
 {ru}	U+0159	ř	LATIN SMALL LETTER R WITH CARON
 {Ribi1}	=	???	unknown
-{Ribi}	=	???	unknown
+{Ribi}	U+2653	♓	PISCES
 {Rak1}	=	???	unknown
-{Rak}	=	???	unknown
+{Rak}	U+264B	♋	CANCER
 {PSI}	U+03A8	Ψ	GREEK CAPITAL LETTER PSI
 {pomladna točka}	=	???	unknown
 {podmnozica}	=	???	unknown
-{Pluton}	=	???	unknown
+{Pluton}	U+2647	♇	PLUTO
 {pluton}	U+2647	♇	PLUTO
 {paragraf}	U+00A7	§	SECTION SIGN
-{padni vozel}	=	???	unknown
+{padni vozel}	U+260B	☋	DESCENDING NODE
 {Oven1}	=	???	unknown
-{Oven}	=	???	unknown
-{opozicija}	=	???	unknown
+{Oven}	U+2648	♈	ARIES
+{opozicija}	U+260D	☍	OPPOSITION
 {O\}	U+00D2	Ò	LATIN CAPITAL LETTER O WITH GRAVE
 {O//}	U+0150	Ő	LATIN CAPITAL LETTER O WITH DOUBLE ACUTE
 {o^.}	U+1ED9	ộ	LATIN SMALL LETTER O WITH CIRCUMFLEX AND DOT BELOW
 {o\\}	o,U+030F	ȍ	LATIN SMALL LETTER O + COMBINING DOUBLE GRAVE ACCENT
 {o: }	U+00F6	ö	LATIN SMALL LETTER O WITH DIAERESIS
-{o/.}	=	???	unknown
+{o/.}	o,0,U+0323	o0̣	LATIN SMALL LETTER O + DIGIT ZERO + COMBINING DOT BELOW
 {nielement}	=	???	unknown
-{Neptun}	=	???	unknown
+{Neptun}	U+2646	♆	NEPTUNE
 {neptun}	U+2646	♆	NEPTUNE
 {nad}	=	???	unknown
 {n ,}	U+0146	ņ	LATIN SMALL LETTER N WITH CEDILLA
-{Merkur}	=	???	unknown
-{Mars}	=	???	unknown
+{Merkur}	U+263F	☿	MERCURY
+{Mars}	U+2642	♂	MALE SIGN
 {m .}	U+1E43	ṃ	LATIN SMALL LETTER M WITH DOT BELOW
-{Luna}	=	???	unknown
+{Luna}	U+263E	☾	LAST QUARTER MOON
 {Lev1}	=	???	unknown
-{Lev}	=	???	unknown
+{Lev}	U+264C	♌	LEO
 {l/}	U+013A	ĺ	LATIN SMALL LETTER L WITH ACUTE
 {l'}	U+013E	ľ	LATIN SMALL LETTER L WITH CARON
-{kvadratura}	=	???	unknown
+{kvadratura}	U+2610	☐	BALLOT BOX
 {kvadratek}	U+25AB	▫	WHITE SMALL SQUARE
 {KROGEC}	U+2022	•	BULLET
 {krogec}	U+25E6	◦	WHITE BULLET
 {Kozorog1}	=	???	unknown
-{Kozorog}	=	???	unknown
-{konjunkcija}	=	???	unknown
+{Kozorog}	U+2651	♑	CAPRICORN
+{konjunkcija}	U+260C	☌	CONJUNCTION
 {k/}	U+1E31	ḱ	LATIN SMALL LETTER K WITH ACUTE
 {Jv}	J	J	LATIN CAPITAL LETTER J
-{Jupiter}	=	???	unknown
+{Jupiter}	U+2643	♃	JUPITER
 {integral}	U+222B	∫	INTEGRAL
 {-hv->}	=	???	unknown
 {hi307}	=	???	unknown
@@ -320,21 +322,21 @@
 {E-}	U+0112	Ē	LATIN CAPITAL LETTER E WITH MACRON
 {e~}	U+1EBD	ẽ	LATIN SMALL LETTER E WITH TILDE
 {Dvojčka1}	=	???	unknown
-{Dvojčka}	=	???	unknown
-{dvižni vozel}	=	???	unknown
+{Dvojčka}	U+264A	♊	GEMINI
+{dvižni vozel}	U+260A	☊	ASCENDING NODE
 {Devica1}	=	???	unknown
-{Devica}	=	???	unknown
+{Devica}	U+264D	♍	VIRGO
 {Delta}	U+0394	Δ	GREEK CAPITAL LETTER DELTA
-{deleatur}	=	???	unknown
+{deleatur}	U+03D1	ϑ (Θ)	GREEK THETA SYMBOL
 {d-}	d,U+0304	d̄	LATIN SMALL LETTER D + COMBINING MACRON
 {c-}	c,U+0304	c̄	LATIN SMALL LETTER C + COMBINING MACRON
 {bp306}	U+00FE	þ	LATIN SMALL LETTER THORN
 {Bik1}	=	???	unknown
-{Bik}	=	???	unknown
+{Bik}	U+2649	♉	TAURUS
 {b-}	b,U+0304	b̄	LATIN SMALL LETTER B + COMBINING MACRON
 {a}	=	???	unknown
 {a//}	a,U+030B	a̋	LATIN SMALL LETTER U + COMBINING DOUBLE ACUTE ACCENT
-{a-/}	=	???	unknown
+{a-/}	U+0101,U+0301	ā́	LATIN SMALL LETTER A WITH MACRON + COMBINING ACUTE ACCENT
 {a,}	U+0105	ą	LATIN SMALL LETTER A WITH OGONEK
 {6}	U+044C	ь	CYRILLIC SMALL LETTER SOFT SIGN
 {6-}	=	???	unknown
@@ -348,9 +350,9 @@
 {<-->}	U+2194	↔	LEFT RIGHT ARROW
 {--}	U+2014	—	EM DASH
 {-+}	U+2213	∓	MINUS-OR-PLUS SIGN
-{'''}	=	???	unknown
-{%...}	=	???	unknown
-{ \\}	=	???	unknown
+{'''}	U+2034	‴	TRIPLE PRIME
+{%...}	U+22EE	⋮	VERTICAL ELLIPSIS
+{ \\}	U+02F5	˵	MODIFIER LETTER MIDDLE DOUBLE GRAVE ACCENT
 {}	-	-	Glue (REMOVE)
 {  c}	U+00B8	¸	CEDILLA
 { %,,}	U+02DD	˝	DOUBLE ACUTE ACCENT
