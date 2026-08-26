@@ -1,9 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <sourceDesc xmlns="http://www.tei-c.org/ns/1.0" xml:lang="sl">
   <biblFull>
     <titleStmt>
-      <title>Veliki splošni leksikon: neobjavljena različica</title>
+      <title type="main">Veliki splošni leksikon</title>
+      <title type="sub">Neobjavljena različica</title>
       <editor>Pogačnik, Aleš</editor>
     </titleStmt>
+    <editionStmt>
+      <p>Različica baze, ki je do decembra 2010 nastajala na DZS, d. d.</p>
+    </editionStmt>
     <publicationStmt>
       <authority/>
       <date>2010</date>
@@ -12,29 +17,17 @@
     <sourceDesc>
       <biblFull>
         <titleStmt>
-          <title>Veliki splošni leksikon: priročna izdaja v dvajsetih knjigah</title>
+          <title type="main">Veliki splošni leksikon</title>
+          <title type="sub">Priročna izdaja v dvajsetih knjigah</title>
           <editor>Pogačnik, Aleš</editor>
-          <editor>Podobnik, Klemen</editor>
-          <author>Bele, Ivan</author>
-          <author>Galič, Aleš</author>
-          <author>Grilc, Peter</author>
-          <author>Jakulin, Vid</author>
-          <author>Juhart, Miha</author>
-          <author>Kristan, Ivan</author>
-          <author>Polajnar-Pavčnik, Ada</author>
-          <author>Simič, Vladimir</author>
-          <respStmt>
-            <persName>Pogačnik, Aleš</persName> <resp>prireditelj</resp>
-          </respStmt>
-          <respStmt>
-            <persName>Zavrl, Irena</persName> <resp>prevajalec</resp>
-          </respStmt>
         </titleStmt>
+        <editionStmt><p>Tiskana izdaja, ki je tedensko izhajala kot priloga časopisa Dnevnik med februarjem in junijem 2006.</p></editionStmt>
         <publicationStmt>
-          <publisher>DZS</publisher>
+          <publisher>DZS, d. d.</publisher>
           <pubPlace>Ljubljana</pubPlace>
           <date>2006</date>
-          <idno type="COBISS.SI-ID">224226304</idno>
+          <idno type="COBISS.SI-ID"
+                corresp="https://plus.cobiss.net/cobiss/si/sl/data/cobib/224226304">224226304</idno>
           <idno type="ISBN">86-341-4129-2 ; 86-341-4130-6 ; 86-341-4131-4 ; 86-341-4132-2 ;
           86-341-4133-0 ; 86-341-4134-9 ; 86-341-4135-7 ; 86-341-4136-5 ; 86-341-4137-3 ;
           86-341-4138-1 ; 86-341-4139-X ; 86-341-4140-3 ; 86-341-4141-1 ; 86-341-4142-X ;
@@ -47,68 +40,32 @@
               <title type="main">Veliki splošni leksikon</title>
               <title type="sub">Elektronska izd. na plošči CD-rom</title>
               <editor>Pogačnik, Aleš</editor>
-              <editor>Vidmar, Ksenija H.</editor>
               <respStmt>
-                <persName>Topole Maja</persName> <resp>prevajalec</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Pavšek, Miha</persName> <resp>fotograf</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Pavšek, Miha</persName> <resp>prevajalec</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Gabrovec, Matej</persName> <resp>prevajalec</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Perko, Drago</persName> <resp>prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Urbanc, Mimi</persName> <resp>prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Repolusk, Peter</persName> <resp>prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Kladnik, Drago</persName> <resp>prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Pavšek, Miha</persName> <resp>prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Hrvatin, Mauro</persName> <resp>prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Stergar, Janez</persName> <resp>prevajalec, področni urednik, prireditelj</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Jesih, Boris</persName> <resp>prevajalec</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Vilhar, Nada</persName> <resp>prevajalec</resp>
-              </respStmt>
-              <respStmt>
-                <persName>Prpič, Marko</persName> <resp>prireditelj</resp>
+                <resp key="softwareDevelopment">programska izvedba</resp>
+                <orgName>AMEBIS, d. o. o., Kamnik</orgName>
               </respStmt>
             </titleStmt>
+            <editionStmt><p>CD-rom v programu ASP (knjižni polici) podjetja Amebnis.</p></editionStmt>
             <publicationStmt>
-              <publisher>DZS</publisher>
+              <publisher>DZS, d. d.</publisher>
               <pubPlace>Ljubljana</pubPlace>
               <date>2005</date>
-              <idno type="COBISS.SI-ID">218770944</idno>
+              <idno type="COBISS.SI-ID" corresp="https://plus.cobiss.net/cobiss/si/sl/data/cobib/218770944">218770944</idno>
               <idno type="ISBN">86-341-3085-1</idno>
             </publicationStmt>
             <sourceDesc>
               <biblFull>
                 <titleStmt>
-                  <title>Veliki splošni leksikon: v osmih knjigah</title>
+                  <title type="main">Veliki splošni leksikon</title>
+                  <title type="sub">V osmih knjigah</title>
                   <editor>Javornik, Marija</editor>
                 </titleStmt>
+                <editionStmt><p>Tiskana izdaja, komplet 4 + 4 knjig.</p></editionStmt>
                 <publicationStmt>
-                  <publisher>DZS</publisher>
+                  <publisher>DZS, d. d.</publisher>
                   <pubPlace>Ljubljana</pubPlace>
                   <date>1997-1998</date>
-                  <idno type="COBISS.SI-ID">16769373</idno>
+                  <idno type="COBISS.SI-ID" corresp="https://plus.cobiss.net/cobiss/si/sl/data/cobib/16769373">16769373</idno>
                   <idno type="ISBN">86-341-1284-5 ; 86-341-2029-5 ; 86-341-2030-9 ; 86-341-2031-7 ;
                   86-341-2032-5 ; 86-341-2033-3 ; 86-341-2034-1 ; 86-341-2035-X</idno>
                 </publicationStmt>
@@ -118,11 +75,12 @@
                       <title>Der Knaur: Universallexikon</title>
                       <editor>Keienburg, Wolf et al.</editor>
                     </titleStmt>
+                    <editionStmt><p>Tiskana izdaja v 15 zvezkih.</p></editionStmt>
                     <publicationStmt>
                       <publisher>Lexikographisches Institut</publisher>
                       <pubPlace>München</pubPlace>
                       <date>1990-1992</date>
-                      <idno type="COBISS.SI-ID">4848717</idno>
+                      <idno type="COBISS.SI-ID" corresp="https://plus.cobiss.net/cobiss/si/sl/data/cobib/4848717">4848717</idno>
                     </publicationStmt>
                   </biblFull>
                 </sourceDesc>

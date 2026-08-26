@@ -34,8 +34,9 @@ sample-conll:
 	Scripts/merge-conllu.pl Sample/DZS-lex-sample.meta.tmp < Sample/DZS-lex-sample.bare.conllu > Sample/DZS-lex-sample.conllu
 	rm Sample/DZS-lex-sample.bare.conllu Sample/DZS-lex-sample.meta.tmp
 sample-ana:
-	${venv}; ${python} Scripts/anno.py < Sample/DZS-lex-sample.txt > Sample/DZS-lex-sample.bare.conllu
-	rm Sample/DZS-lex-sample.txt
+	#${venv}; ${python} Scripts/anno.py < Sample/DZS-lex-sample.txt > Sample/DZS-lex-sample.bare.conllu
+	${python} Scripts/anno.py < Sample/DZS-lex-sample.txt > Sample/DZS-lex-sample.bare.conllu
+	#rm Sample/DZS-lex-sample.txt
 sample-tei2txt:
 	$s -xsl:Scripts/tei2txt.xsl Sample/DZS-lex-sample.body.xml > Sample/DZS-lex-sample.txt
 sample-dzs2tei:

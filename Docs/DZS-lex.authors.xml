@@ -1,1556 +1,3134 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <titleStmt xmlns="http://www.tei-c.org/ns/1.0">
 
   <respStmt>
     <resp>Urednica prve knjižne izdaje</resp>
-    <persName role="edt">mag. Marija Javornik</persName>
+    <persName role="pbd">
+      <roleName type="honorific" full="abb">mag.</roleName>
+      <forename>Marija</forename>
+      <surname>Javornik</surname>
+    </persName>
   </respStmt>
   
   <respStmt>
     <resp>Urednik kasnejših izdaj</resp>
-    <persName role="edt wfw">mag. Aleš Pogačnik</persName>
+    <persName role="pbd wfw" ref="https://orcid.org/0000-0001-5100-9062">
+      <roleName type="honorific" full="abb">mag.</roleName>
+      <forename>Aleš</forename>
+      <surname>Pogačnik</surname>
+    </persName>
   </respStmt>
 
   <respStmt>
-    <resp>Računalniška priprava datoteke za CD ROM</resp>
+    <resp>Računalniška priprava datotek za CD ROM in tiskane izdaje</resp>
     <orgName role="mrk">AMEBIS, d. o. o., Kamnik</orgName>
   </respStmt>
   
   <respStmt>
+    <resp>Prelom tiskanih izdaj</resp>
+    <orgName role="mrk">Syncomp, d. o. o.</orgName>
+  </respStmt>
+  
+  <respStmt>
     <resp>Kodiranje TEI XML</resp>
-    <persName role="mrk" ref="https://orcid.org/0000-0002-1560-4099">Tomaž Erjavec</persName>
-  </respStmt>
-
-  <respStmt>
-    <persName role="wrt">dr. Barbara Backhaus</persName>
-    <resp>genetika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Gabriele Bader-Grießmeyer</persName>
-    <resp>moda (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Elmar Bernhard</persName>
-    <resp>kultura jv. Azije (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Karl Binswanger</persName>
-    <resp>orientalistika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Henning Bischof</persName>
-    <resp>predkolumbijske kulture (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Roland Bischoff</persName>
-    <resp>zoologija, kmetijstvo, gozdarstvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Ulrich von Bock und Polach</persName>
-    <resp>medicina, farmakologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Julius Bohus</persName>
-    <resp>šport (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Klaus Born</persName>
-    <resp>ljudstva (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Wilhelm Brandl</persName>
-    <resp>filozofija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Kai Brodersen</persName>
-    <resp>antična zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Dieter Brosche</persName>
-    <resp>strojništvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Rüdiger von Bruch</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans Joachim Brüning</persName>
-    <resp>pravo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Peter Buddeberg</persName>
-    <resp>arhitektura (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Petra Christohersen</persName>
-    <resp>indologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Adolf Denz</persName>
-    <resp>jezikoslovje (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Johannes Determann</persName>
-    <resp>tisk (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Karl Dickopf</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Herbert Dinkel</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Uwe Ebel</persName>
-    <resp>nordijska književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Wolfgang Eitel</persName>
-    <resp>romanska književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Felicitas Englisch</persName>
-    <resp>filozofija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Christian Eppelsheim</persName>
-    <resp>kemija, računalništvo, strojništvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Thorwald Ewe</persName>
-    <resp>biokemija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Eberhard Fahrbach</persName>
-    <resp>oceanografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Jutta Feist-Kohler</persName>
-    <resp>zoologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Ernst Ferber</persName>
-    <resp>vojaško področje (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Nikolaus Flueler</persName>
-    <resp>Švica (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Hannelore Forster</persName>
-    <resp>etnologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Ulrich Freitag</persName>
-    <resp>kartografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. August Fröschle-Firnmann</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Jürgen Gerstenmaier</persName>
-    <resp>pedagogika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Elisabeth Giese</persName>
-    <resp>antična umetnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Gunter Glauert</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Stephan von Gnielinski</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Klaus Götze</persName>
-    <resp>medicina, farmakologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Lutz Götze</persName>
-    <resp>jezikoslovje (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Peter Gräf</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans Joachim Gregor</persName>
-    <resp>antropologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Erwin Grötzbach</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Carel Ter Haar</persName>
-    <resp>nizozemska književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Brigitte Haberer</persName>
-    <resp>nemška književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans Halbey</persName>
-    <resp>pisave, založništvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans-Joachim Härtel</persName>
-    <resp>književnost vzhodne in jugovzhodne Evrope (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Günther Hartung</persName>
-    <resp>kemija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Edgar Harvolk</persName>
-    <resp>etnologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Ursula Hermann</persName>
-    <resp>tujke (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans Heuser</persName>
-    <resp>vinarstvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Helmut Hiller</persName>
-    <resp>pisave, založništvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Burkhard Hofmeister</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Klaus Hormann</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Dieter Huhn</persName>
-    <resp>hematologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Fritz Jensch, M. A.</persName>
-    <resp>glasba (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans Kaletsch</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Wilhelm Kalff</persName>
-    <resp>filozofija, psihologija, pedagogika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Hartmut Kamp</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Adolf Karger</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Anne-Rose Katz-Steiner</persName>
-    <resp>film, gledališče, ples, mediji (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Gunter Keiz</persName>
-    <resp>ribištvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Wilfried Keller</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Günther Kießling</persName>
-    <resp>vojaško področje (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Milan Klima</persName>
-    <resp>anatomija, histologija, embriologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Inge-Lore Kluge</persName>
-    <resp>japonska književnost in umetnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Richard Knerr</persName>
-    <resp>fizika, matematika, igre (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans-Peter Kosac</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Georg Kossak</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Christoph Kraiker</persName>
-    <resp>psihologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Jörg Krämer</persName>
-    <resp>glasba (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Horst Kreß</persName>
-    <resp>embriologija, fiziologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Gudrun Krüger</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Annemarie Kuhn-Wengenmayr</persName>
-    <resp>umetnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Fred Kurt</persName>
-    <resp>splošna biologija, zoologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Michael Lachner</persName>
-    <resp>sinologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Amei Lang</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Georg Ledig</persName>
-    <resp>sociologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Karl Lenz</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Barbara Linner</persName>
-    <resp>judaistika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Wolfgang Lippert</persName>
-    <resp>botanika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Jürgen Markl</persName>
-    <resp>fiziologija, citologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Adelheid Mette</persName>
-    <resp>indologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Thomas Metzger</persName>
-    <resp>sociologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Klaus Mittermaier</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Max Mittler</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Dorothée Müller</persName>
-    <resp>evropska umetnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans-Peter Müller</persName>
-    <resp>teologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">De. Rainer A. Müller</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Stefan Müller-Kunz</persName>
-    <resp>Švica (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Claus Niedermaier</persName>
-    <resp>podjetja (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Marianne Nuß</persName>
-    <resp>ljudstva (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Otto Oberholzer</persName>
-    <resp>nordijska književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Reinhard Paesler</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Klaus Pester</persName>
-    <resp>poklici (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Wolfgang Pfeiffer</persName>
-    <resp>zoologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Ulrich Pietrusky</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Albrecht Freiherr von Pölnitz</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Ingeborg von Poser Und Groß-NAEDLITZ</persName>
-    <resp>živilska tehnologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Helmut Presser</persName>
-    <resp>pisave, založništvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Holger Preuschoft</persName>
-    <resp>antropologija, paleontologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Signe Preuschoft</persName>
-    <resp>psihologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Leo Prijs</persName>
-    <resp>judaistika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Adam Quintus</persName>
-    <resp>tehnika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Josef H. Reichholf</persName>
-    <resp>ekologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Gislind M. Ritz</persName>
-    <resp>etnologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Albrecht Roeseler</persName>
-    <resp>glasba (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Wolfgang Rössig</persName>
-    <resp>romanska književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Horst-Hennek Rohlfs</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Attila J. Roos</persName>
-    <resp>tehnika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Rainer Roth</persName>
-    <resp>meteorologija, klimatologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Paul Rump</persName>
-    <resp>gospodarstvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Karl Ruppert</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Karl-Ferdinand Schädler</persName>
-    <resp>afriška umetnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Peter-Jochen Schäfer</persName>
-    <resp>meteorologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Heinz Schamp</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Erhard Schiefer</persName>
-    <resp>ugrofinska književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Helmut Schindler</persName>
-    <resp>predkolumbijske kulture (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Klara Schreiner</persName>
-    <resp>psihologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Lothar Schuckert</persName>
-    <resp>zgodovina (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Walter Schumann</persName>
-    <resp>geologija, mineralogija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Robert Spengler</persName>
-    <resp>tehnika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Walter Sperling</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Thomas Steib</persName>
-    <resp>vrtnarstvo (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Reinhard Steiner</persName>
-    <resp>umetnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Clemens Maria Steuer</persName>
-    <resp>Avstrija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">mag. Heinz Steuer</persName>
-    <resp>geografija, Avstrija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Gustav Stratil-Sauer</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Renate Straube</persName>
-    <resp>zgodovina odkritij (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Wolf Tietze</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Gerhard Tomczak</persName>
-    <resp>oceanografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Lothar Träger</persName>
-    <resp>biokemija, fiziologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Manfred Veit M. A.</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Friedrich Vetter</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Peter P. Waller</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Thomas Weyh</persName>
-    <resp>tehnika (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Hans-Theo Weyhofen</persName>
-    <resp>katoliška teologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Ulrich Wieczorek</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Herbert Wiesner</persName>
-    <resp>nemška književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Dieter Witt</persName>
-    <resp>živilska tehnologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Klaus-Jürgen Zaadhof</persName>
-    <resp>bakteriologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Heinrich Zech</persName>
-    <resp>šport (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Rolf Andreas Zell</persName>
-    <resp>genetika, citologija, hematologija (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">Renate Zeschnitz</persName>
-    <resp>anglosaška književnost (pri nemški izdaji)</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt">dr. Heinz-Gerhard Zimpel</persName>
-    <resp>geografija (pri nemški izdaji)</resp>
+    <persName role="mrk" ref="https://orcid.org/0000-0002-1560-4099">
+      <forename>Tomaž</forename>
+      <surname>Erjavec</surname>
+    </persName>
   </respStmt>
   
-  <respStmt>
-    <persName role="sub">dr. Milan Adamič</persName>
-    <resp>lovstvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Marko Aljančič</persName>
-    <resp>zoologija/sesalci, splošna biologija, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">mag. Vladimir Alkalaj</persName>
-    <resp>vinarstvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">Bronislava Aubelj</persName>
-    <resp>pregled grških in latinskih imen, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">Sašo Avsec</persName>
-    <resp>fizika, kemijska procesna tehnika, splošna tehnika, strojništvo, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Matjaž Barbo</persName>
-    <resp>glasba, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Andrej Bauer</persName>
-    <resp>matematika, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Marja Bešter</persName>
-    <resp>jezikoslovje, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Ivan Bele</persName>
-    <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Zoran Belec</persName>
-    <resp>gozdarstvo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Marjana Benčina</persName>
-    <resp>ameriška, nemška in nizozemska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Igor Evgen Bergant</persName>
-    <resp>šport, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. France Bernot</persName>
-    <resp>meteorologija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Marko Bertok</persName>
-    <resp>ribištvo, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Vida Bonač</persName>
-    <resp>zavarovalništvo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Andreja Bricelj</persName>
-    <resp>medicina, prevod, lovstvo, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Mihael Bricelj</persName>
-    <resp>farmakologija, mikrobiologija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Jan Carnelutti</persName>
-    <resp>zoologija/metulji, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Iza Ciglenečki</persName>
-    <resp>medicina, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Bojan Djurić</persName>
-    <resp>antična umetnost, antična zgodovina, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Mojca Dobnikar</persName>
-    <resp>sociologija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Pavel Dolenc</persName>
-    <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Zdenka Erbežnik</persName>
-    <resp>filozofija, tujke, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Mario Fakin</persName>
-    <resp>splošna tehnika, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Ljuba Fende</persName>
-    <resp>tisk, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Aleš Galič</persName>
-    <resp>civilno pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Jože Gasperič</persName>
-    <resp>elektrotehnika, elektronika, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Tomaž Gerden</persName>
-    <resp>sodobna zgodovina, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Damir Globočnik</persName>
-    <resp>likovna umetnost, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Tinka Golob</persName>
-    <resp>portugalska književnost, prevod naslovov posameznih del</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Dominik Gregl</persName>
-    <resp>letalstvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Vera Gregorač</persName>
-    <resp>glasba, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">dr. Peter Grilc</persName>
-    <resp>civilno pravo, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Hilda Hašaj</persName>
-    <resp>nemška književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Lena Holmqvist</persName>
-    <resp>nordijska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Bogdan Horvat</persName>
-    <resp>zoologija/žuželke, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Štefan Horvat</persName>
-    <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Božo Iglič</persName>
-    <resp>kemijska procesna tehnika, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Alojz Ihan</persName>
-    <resp>bakteriologija, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Breda Ilich-Klančnik</persName>
-    <resp>likovna umetnost, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Franc Jakopin</persName>
-    <resp>romunska književnost, prevod naslovov posameznih del</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Vid Jakulin</persName>
-    <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Anton Janko</persName>
-    <resp>nemška književnost, izbor gesel v nemškem geslovniku</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">mag. Marija Javornik</persName>
-    <resp>rodoslovna debla, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Frane Jerman</persName>
-    <resp>filozofija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Boris Jesih</persName>
-    <resp>zgodovina, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Ludvik Jošar</persName>
-    <resp>protestantska teologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Mihael Jožef Toman</persName>
-    <resp>zoologija/ribe, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Miha Juhart</persName>
-    <resp>civilno pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Branka Kalenič-Ramšak</persName>
-    <resp>španska književnost, prevod naslovov posameznih del</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">Bojan Kavčič</persName>
-    <resp>film, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Vita Kilar</persName>
-    <resp>baltska, italijanska, novogrška, novolatinska, španska, portugalska, južnoameriška, romunska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Ida Knez</persName>
-    <resp>geografija, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Marija Knez-Bergant</persName>
-    <resp>šport, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Peter Kobe</persName>
-    <resp>kazensko pravo, priprava geslovnika</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Suzana Koncut</persName>
-    <resp>romanska književnost, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Borut Korun, dr. med.</persName>
-    <resp>indijanska ljudstva, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="com">dr. Janko Kos</persName>
-    <resp>slovenska književnost, predlog novih gesel, geslo slovenska književnost</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Nataša Koselj</persName>
-    <resp>arhitektura, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">mag. Črt Kostevc</persName>
-    <resp>ekonomija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">mag. Adrijan Košir</persName>
-    <resp>geologija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Miha Kovač</persName>
-    <resp>založništvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Nina Kozinc</persName>
-    <resp>afriška umetnost, etnologija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Matej Krajnc</persName>
-    <resp>glasba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Metka Kralj</persName>
-    <resp>antropologija, biokemija, genetika, okolje, raziskovalci, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Fedor Krejči</persName>
-    <resp>medicina, preglednica o zastrupitvah</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Marjana Križaj</persName>
-    <resp>ples, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">dr. Martina Križaj-Ortar</persName>
-    <resp>jezikoslovje, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Alojz Križman</persName>
-    <resp>splošna tehnika, strojništvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">dr. Ivan Kristan</persName>
-    <resp>ustavno pravo, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Samo Krušič</persName>
-    <resp>splošna religiologija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Marko Kumar</persName>
-    <resp>tisk, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Primož Kuret</persName>
-    <resp>glasba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Samo Kuščer</persName>
-    <resp>računalništvo, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp sub">Jaro Lajovic, dr. med.</persName>
-    <resp>medicina, strokovna redakcija, fiziologija, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Gorazd Lešnjak</persName>
-    <resp>matematika, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Janko Lojen</persName>
-    <resp>splošna tehnika, strojništvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">mag. Gorazd Lojen</persName>
-    <resp>splošna tehnika, strojništvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Milan Lovka</persName>
-    <resp>biologija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">Janez Luštrek</persName>
-    <resp>denarne enote, preglednica</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Breda Luthar</persName>
-    <resp>mediji, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Jože Maček</persName>
-    <resp>fitomedicina, kmetijstvo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Tadej Markun</persName>
-    <resp>elektronika, kemijska procesna tehnika, lesarstvo, regulacijska tehnika, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Vanesa Matajc</persName>
-    <resp>češka, poljska, hrvaška, bosanska, jugoslovanska, ruska, bolgarska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Marijan Medič</persName>
-    <resp>lesarstvo, pregled prevoda, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">dr. Zdenko Medveš</persName>
-    <resp>pedagogika, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Duška Meh</persName>
-    <resp>medicina, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Franc Merzelj</persName>
-    <resp>lesarstvo, pregled prevoda, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">dr. Blaž Mesec</persName>
-    <resp>psihologija, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">mag. Helena Mihelčič</persName>
-    <resp>ekonomija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">dr. Miran Mihelčič</persName>
-    <resp>ekonomija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Vekoslav Mihevc</persName>
-    <resp>lesarstvo, pregled prevoda, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Mira Miladinovič-Zalaznik</persName>
-    <resp>nemška književnost, izbor gesel v nemškem geslovniku</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Jasna Milinkovič</persName>
-    <resp>šport, igre, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Barbara Modec</persName>
-    <resp>kemija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Henrik Neubauer, dr. med.</persName>
-    <resp>ples, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Irena Novak-Popov</persName>
-    <resp>slovenska književnost, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Maja Ondračka</persName>
-    <resp>fizika, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Janez Orešnik</persName>
-    <resp>jeziki, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Štefan Oštir</persName>
-    <resp>kmetijstvo, mlekarstvo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">Damjan J. Ovsec</persName>
-    <resp>slovanska in slovenska mitologija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Jože Pavlič Damijan</persName>
-    <resp>ekonomija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Andrej Paulin</persName>
-    <resp>metalurgija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">Franc Pavlin</persName>
-    <resp>kmetijstvo, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Franc Pečelin</persName>
-    <resp>vojaško področje, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Zdravko Petkovšek</persName>
-    <resp>meteorologija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">Tomislav Pirc</persName>
-    <resp>glasba, pregled gesel, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Saša Pirkmaier</persName>
-    <resp>lesarstvo, pregled prevoda, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Klemen Podobnik</persName>
-    <resp>pravo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">mag. Aleš Pogačnik</persName>
-    <resp>filozofija, strokovna redakcija, nova gesla, glasba, pregled gesel, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">Jelka Pogačnik</persName>
-    <resp>koordinacija avtorjev za področje zoologije in botanike</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Dražigost Pokorn</persName>
-    <resp>medicina, pregled gesel o prehrani</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Ada Polajnar-Paučnik</persName>
-    <resp>civilno pravo, priprava geslovnika</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Milena Polanič</persName>
-    <resp>indijska, japonska, kitajska, orientalska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Jure Potokar</persName>
-    <resp>glasba, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">mag. Marko Prpič</persName>
-    <resp>RTV, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Ivan Pucko</persName>
-    <resp>vzhodna Cerkev, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">Breda Rajar</persName>
-    <resp>moda, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Zdenko Rajher</persName>
-    <resp>vinarstvo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Pavla Ranzinger</persName>
-    <resp>astronomija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Jože Resnik</persName>
-    <resp>lesarstvo, pregled prevoda, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Tatjana Rijavec</persName>
-    <resp>tekstilstvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Janez Rotar</persName>
-    <resp>gesla bosanska, hrvaška, makedonska, srbska in črnogorska književnost</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Vinko Rozman</persName>
-    <resp>lesarstvo, pregled prevoda, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Lidija Saje</persName>
-    <resp>igre, prehrana, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Marija Saksida</persName>
-    <resp>elektrotehnika, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Tomaž Saksida</persName>
-    <resp>elektrotehnika, kemijska procesna tehnika, podjetja, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">Irena Samide</persName>
-    <resp>gledališče, založništvo, germanska književnost prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Gabrijel Seljak</persName>
-    <resp>botanika/glive, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Vladimir Simič</persName>
-    <resp>pravna zgodovina, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">dr. Aleksander Sitar</persName>
-    <resp>slovenski znanstveniki, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Ignac Sivec</persName>
-    <resp>zoologija/žuželke, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Peter Skoberne</persName>
-    <resp>botanika, prevod, priredba, nova gesla, okolje, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Andrej E. Skubic</persName>
-    <resp>jezikoslovje, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Ingrid Slavec-Gradišnik</persName>
-    <resp>etnologija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Nataša Smolar</persName>
-    <resp>botanika/alge, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Vid Snoj</persName>
-    <resp>splošna religiologija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Ciril Sorč</persName>
-    <resp>katoliška teologija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Marija Stankovič</persName>
-    <resp>tekstil, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Milutin Stankovič</persName>
-    <resp>tekstil, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Lovro Stanovnik</persName>
-    <resp>farmakologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Rok Stergar</persName>
-    <resp>zgodovina, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Janez Stergar</persName>
-    <resp>urednik za zgodovino, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">Alenka Strdin</persName>
-    <resp>medicina, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">mag. Jelka Strgar</persName>
-    <resp>botanika, vrtnarstvo, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Milena Suwa Stanojevič</persName>
-    <resp>prehrana, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Polonca Svetlin-Gvardjančič</persName>
-    <resp>ugrofinska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Marjan Šimenc</persName>
-    <resp>filozofija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Goran Šiška</persName>
-    <resp>pravo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Alenka Šivic-Dular</persName>
-    <resp>jeziki, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Neva Šlibar</persName>
-    <resp>nemška književnost, izbor gesel v nemškem geslovniku</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Zmago Šmitek</persName>
-    <resp>ljudstva, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Franci Štampar</persName>
-    <resp>kmetijstvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Marija Štefančič</persName>
-    <resp>antropologija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Nikolaj Štritof</persName>
-    <resp>astronomija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Pavla Štrukelj</persName>
-    <resp>neevropske umetnosti, kulture in religije, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Jasna Štrus</persName>
-    <resp>citologija, embriologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Anton Štuhec</persName>
-    <resp>strojništvo, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Ivan Štuhec</persName>
-    <resp>etologija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Matjaž Štuhec</persName>
-    <resp>fizika, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Hanka Štular</persName>
-    <resp>likovna umetnost, prevod, priredba, nova gesla, dodatki o umetnostnozgodovinskih spomenikih v Sloveniji</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Kazimir Tarman</persName>
-    <resp>ekologija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Nikolaj Torelli</persName>
-    <resp>lesarstvo, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">Borut Trapečar, dr. Vet. Med.</persName>
-    <resp>veterina, zoologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Vera Troha</persName>
-    <resp>italijanska književnost, prevod naslovov posameznih del</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Peter Trontelj</persName>
-    <resp>zoologija/ptiči, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">dr. Ivan Turk</persName>
-    <resp>ekonomija, strokovna redakcija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Miroslav Ulčar</persName>
-    <resp>vojaštvo, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl sub">Marko Urbanija</persName>
-    <resp>katoliška teologija, religija, mitologija, prevod, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">Pavla Uršič-Kunej</persName>
-    <resp>koordinacija avtorjev za področje glasbe</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Amanda Valič</persName>
-    <resp>ribištvo, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Štefan Vevar</persName>
-    <resp>gledališče, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Nada Vilhar</persName>
-    <resp>zgodovina, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Ksenija H. Vidmar</persName>
-    <resp>sociologija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Tomo Virk</persName>
-    <resp>urednik za književnost, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Jože Vogrinc</persName>
-    <resp>sociologija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="adp wrt com">Mateja Vraničar</persName>
-    <resp>ekonomija, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Barbara Vrečko</persName>
-    <resp>mednarodno pravo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Tone Vrhovnik Straka</persName>
-    <resp>književnost, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Dani Vrhovšek</persName>
-    <resp>botanika/alge, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">mag. Nevenka Zabavnik-Cmok</persName>
-    <resp>živinoreja, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Igor Zabel</persName>
-    <resp>likovna umetnost, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Irena Zavrl</persName>
-    <resp>ekonomija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Damjana Zelnik</persName>
-    <resp>zgodovina, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Aleksander Zidanšek</persName>
-    <resp>fizika, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Janez Zor</persName>
-    <resp>glagolica in cirilica, preglednica</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Majda Zorec-Karlovšek</persName>
-    <resp>kemija, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">mag. Zvonka Zupanič-Slavec, dr. med.</persName>
-    <resp>slovenski zdravniki, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Franci Žibert</persName>
-    <resp>ekonomija, strokovna redakcija za področje javnih financ</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Dejan Žlajpah</persName>
-    <resp>gradbeništvo, računalništvo, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Martin Žnideršič</persName>
-    <resp>založništvo, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  
-  <respStmt>
-    <persName role="trl">dr. Metka Bögel-Dodič, ZRC SAZU</persName>
-    <resp>ekologija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Tamara Bosnič, ZRC SAZU</persName>
-    <resp>geografija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Dragan Božič, ZRC SAZU</persName>
-    <resp>arheologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">dr. Slavko Ciglenečki, ZRC SAZU</persName>
-    <resp>arheologija, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">mag. Franc Cimerman, ZRC SAZU</persName>
-    <resp>geologija, mineralogija, paleontologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Borut Drobnjak, ZRC SAZU</persName>
-    <resp>geografija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Janez Dular, ZRC SAZU</persName>
-    <resp>arheologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">Jerneja Fridl, ZRC SAZU</persName>
-    <resp>geografija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Metka Furlan, ZRC SAZU</persName>
-    <resp>indoevropeistika, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Matej Gabrovec, ZRC SAZU</persName>
-    <resp>geografija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Stanko Granda, ZRC SAZU</persName>
-    <resp>rodoslovna debla, pregled</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Jana Horvat, ZRC SAZU</persName>
-    <resp>arheologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">Mauro Hrvatin, ZRC SAZU</persName>
-    <resp>geografija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt sub com">mag. Drago Kladnik, ZRC SAZU</persName>
-    <resp>geografija, prevod, priredba, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">mag. Janja Kogovšek, ZRC SAZU</persName>
-    <resp>kras, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Dušan Kos, ZRC SAZU</persName>
-    <resp>zgodovina, pisave, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">dr. Miha Kosi, ZRC SAZU</persName>
-    <resp>zgodovina, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">Polona Kostanjevec, ZRC SAZU</persName>
-    <resp>izgovarjava</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp wrt com">dr. Dušan Kuščer, ZRC SAZU</persName>
-    <resp>geologija, mineralogija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Oto Luthar, ZRC SAZU</persName>
-    <resp>zgodovina, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">Marko Marinčič, ZRC SAZU</persName>
-    <resp>antična zgodovina, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl adp">dr. Karel Natek, ZRC SAZU</persName>
-    <resp>geografija, oceanografija, kartografija, raziskovalci, izbor gesel v nemških geslovnikih, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt com">dr. Milan Orožen Adamič, ZRC SAZU</persName>
-    <resp>geografija, nova gesla, sodelovanje pri pripravi zemljevidov</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl wrt sub com">mag. Miha Pavšek, ZRC SAZU</persName>
-    <resp>geografija, prevod zemljevidov, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="wrt sub com">dr. Drago Perko, ZRC SAZU</persName>
-    <resp>geografija, strokovna redakcija, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl wrt com">dr. Mario Pleničar, ZRC SAZU</persName>
-    <resp>geologija, mineralogija, paleontologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl wrt com">dr. Andrej Pleterski, ZRC SAZU</persName>
-    <resp>arheologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Francka Premk, ZRC SAZU</persName>
-    <resp>judovska književnost, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Peter Repolusk, ZRC SAZU</persName>
-    <resp>geografija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Veronika Rot, ZRC SAZU</persName>
-    <resp>geografija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Jurij Senegačnik, ZRC SAZU</persName>
-    <resp>geografija, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Sonja Stergaršek, ZRC SAZU</persName>
-    <resp>angleška in francoska književnost, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">dr. Marjeta Šašel Kos, ZRC SAZU</persName>
-    <resp>antična zgodovina, priprava geslovnika, pregled gesel</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Nataša Štefanič, ZRC SAZU</persName>
-    <resp>geografija, prevod</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">dr. Maja Topole, ZRC SAZU</persName>
-    <resp>geografija, prevod zemljevidov</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl">Alfred Trenz, ZRC SAZU</persName>
-    <resp>antična zgodovina, prevod, priredba</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl wrt com">dr. Ivan Turk, ZRC SAZU</persName>
-    <resp>arheologija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="trl wrt com">dr. Dragica Turnšek, ZRC SAZU</persName>
-    <resp>geologija, mineralogija, prevod, priredba, nova gesla</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="sub">Mimi Urbanc, ZRC SAZU</persName>
-    <resp>geografija, strokovna redakcija</resp>
-  </respStmt>
-  <respStmt>
-    <persName role="xxx">Milojka Žalik Huzjan, ZRC SAZU</persName>
-    <resp>navodila za oblikovanje gesel in računalniška obdelava gesel;
-    koordinacija med DZS in ZRC SAZU ob prvi knjižni izdaji</resp>
-  </respStmt>
-
-  <respStmt>
-    <resp>S posameznimi prispevki so sodelovali</resp>
-    <persName role="xxx">Franci Deržanič</persName>
-    <persName role="xxx">Aleksander Kogovšek</persName>
-    <persName role="xxx">mag. Igor Kranjc</persName>
-    <persName role="xxx">dr. Ljubica Marjanovič Umek</persName>
-    <persName role="xxx">Brane Nastran</persName>
-    <persName role="xxx">Primož Pavlin</persName>
-    <persName role="xxx">dr. Boris Sket</persName>
-  </respStmt>
-
-  <respStmt>
-    <resp>Lektorji</resp>
-    <persName role="prf">Irena Androjna-Mencinger</persName>
-    <persName role="prf">Eva Blumauer</persName>
-    <persName role="prf">Tatjana Capuder</persName>
-    <persName role="prf">Nada Colnar</persName>
-    <persName role="prf">Vesna Čopič</persName>
-    <persName role="prf">Tatjana Hosta</persName>
-    <persName role="prf">Lidija Jurman</persName>
-    <persName role="prf">Ludvik Kaluža</persName>
-    <persName role="prf">Tinka Kos</persName>
-    <persName role="prf">Aleksandra Kozarov</persName>
-    <persName role="prf">Marjana Lavrič</persName>
-    <persName role="prf">Dora Mali</persName>
-    <persName role="prf">Nuša Radinja</persName>
-    <persName role="prf">Ana Starešinič</persName>
-    <persName role="prf">Đurđa Strsoglavec</persName>
-    <persName role="prf">Nives Vidrih</persName>
-    <persName role="prf">Barbara Zupan Rogelj</persName>
-    <persName role="prf">Aleksander Zupanc </persName>
-  </respStmt>
+  <resptStmt>
+    <resp>Avtorji</resp>
+    
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Milan</forename>
+        <surname>Adamič</surname>
+      </persName>
+      <resp>lovstvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Marko</forename>
+        <surname>Aljančič</surname>
+      </persName>
+      <resp>zoologija/sesalci, splošna biologija, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Vladimir</forename>
+        <surname>Alkalaj</surname>
+      </persName>
+      <resp>vinarstvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Irena</forename>
+        <surname>Androjna-Mencinger</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt">
+        <forename>Bronislava</forename>
+        <surname>Aubelj</surname>
+      </persName>
+      <resp>pregled grških in latinskih imen, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <forename>Sašo</forename>
+        <surname>Avsec</surname>
+      </persName>
+      <resp>fizika, kemijska procesna tehnika, splošna tehnika, strojništvo, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Barbara</forename>
+        <surname>Backhaus</surname>
+      </persName>
+      <resp>genetika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Gabriele</forename>
+        <surname>Bader-Grießmeyer</surname>
+      </persName>
+      <resp>moda (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Matjaž</forename>
+        <surname>Barbo</surname>
+      </persName>
+      <resp>glasba, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Andrej</forename>
+        <surname>Bauer</surname>
+      </persName>
+      <resp>matematika, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ivan</forename>
+        <surname>Bele</surname>
+      </persName>
+      <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Zoran</forename>
+        <surname>Belec</surname>
+      </persName>
+      <resp>gozdarstvo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Marjana</forename>
+        <surname>Benčina</surname>
+      </persName>
+      <resp>ameriška, nemška in nizozemska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Igor Evgen</forename>
+        <surname>Bergant</surname>
+      </persName>
+      <resp>šport, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>Barbara Backhaus<forename>Elmar</forename>
+        <surname>Bernhard</surname>
+      </persName>
+      <resp>kultura jv. Azije (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>France</forename>
+        <surname>Bernot</surname>
+      </persName>
+      <resp>meteorologija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Marko</forename>
+        <surname>Bertok</surname>
+      </persName>
+      <resp>ribištvo, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Marja</forename>
+        <surname>Bešter</surname>
+      </persName>
+      <resp>jezikoslovje, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Karl</forename>
+        <surname>Binswanger</surname>
+      </persName>
+      <resp>orientalistika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Henning</forename>
+        <surname>Bischof</surname>
+      </persName>
+      <resp>predkolumbijske kulture (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Roland</forename>
+        <surname>Bischoff</surname>
+      </persName>
+      <resp>zoologija, kmetijstvo, gozdarstvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Eva</forename>
+        <surname>Blumauer</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ulrich</forename>
+        <nameLink>von</nameLink>
+        <surname>Bock und Polach</surname>
+      </persName>
+      <resp>medicina, farmakologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Metka</forename>
+        <surname>Bögel-Dodič</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>ekologija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Julius</forename>
+        <surname>Bohus</surname>
+      </persName>
+      <resp>šport (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Vida</forename>
+        <surname>Bonač</surname>
+      </persName>
+      <resp>zavarovalništvo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Klaus</forename>
+        <surname>Born</surname>
+      </persName>
+      <resp>ljudstva (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Tamara</forename>
+        <surname>Bosnič</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dragan</forename>
+        <surname>Božič</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>arheologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Wilhelm</forename>
+        <surname>Brandl</surname>
+      </persName>
+      <resp>filozofija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Andreja</forename>
+        <surname>Bricelj</surname>
+      </persName>
+      <resp>medicina, prevod, lovstvo, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Mihael</forename>
+        <surname>Bricelj</surname>
+      </persName>
+      <resp>farmakologija, mikrobiologija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Kai</forename>
+        <surname>Brodersen</surname>
+      </persName>
+      <resp>antična zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dieter</forename>
+        <surname>Brosche</surname>
+      </persName>
+      <resp>strojništvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Rüdiger</forename>
+        <nameLink>von</nameLink>
+        <surname>Bruch</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans Joachim</forename>
+        <surname>Brüning</surname>
+      </persName>
+      <resp>pravo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Peter</forename>
+        <surname>Buddeberg</surname>
+      </persName>
+      <resp>arhitektura (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Tatjana</forename>
+        <surname>Capuder</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jan</forename>
+        <surname>Carnelutti</surname>
+      </persName>
+      <resp>zoologija/metulji, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Petra</forename>
+        <surname>Christohersen</surname>
+      </persName>
+      <resp>indologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Iza</forename>
+        <surname>Ciglenečki</surname>
+      </persName>
+      <resp>medicina, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Slavko</forename>
+        <surname>Ciglenečki</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>arheologija, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Franc</forename>
+        <surname>Cimerman</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geologija, mineralogija, paleontologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf wfw">
+        <forename>Nada</forename>
+        <surname>Colnar</surname>
+      </persName>
+      <resp>lektroska navodila, lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Vesna</forename>
+        <surname>Čopič</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Adolf</forename>
+        <surname>Denz</surname>
+      </persName>
+      <resp>jezikoslovje (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Franci</forename>
+        <surname>Deržanič</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Johannes</forename>
+        <surname>Determann</surname>
+      </persName>
+      <resp>tisk (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Karl</forename>
+        <surname>Dickopf</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Herbert</forename>
+        <surname>Dinkel</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Bojan</forename>
+        <surname>Djurić</surname>
+      </persName>
+      <resp>antična umetnost, antična zgodovina, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Mojca</forename>
+        <surname>Dobnikar</surname>
+      </persName>
+      <resp>sociologija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Pavel</forename>
+        <surname>Dolenc</surname>
+      </persName>
+      <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Borut</forename>
+        <surname>Drobnjak</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Janez</forename>
+        <surname>Dular</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>arheologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Uwe</forename>
+        <surname>Ebel</surname>
+      </persName>
+      <resp>nordijska književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Wolfgang</forename>
+        <surname>Eitel</surname>
+      </persName>
+      <resp>romanska književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Felicitas</forename>
+        <surname>Englisch</surname>
+      </persName>
+      <resp>filozofija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Christian</forename>
+        <surname>Eppelsheim</surname>
+      </persName>
+      <resp>kemija, računalništvo, strojništvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Zdenka</forename>
+        <surname>Erbežnik</surname>
+      </persName>
+      <resp>filozofija, tujke, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Thorwald</forename>
+        <surname>Ewe</surname>
+      </persName>
+      <resp>biokemija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Eberhard</forename>
+        <surname>Fahrbach</surname>
+      </persName>
+      <resp>oceanografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Mario</forename>
+        <surname>Fakin</surname>
+      </persName>
+      <resp>splošna tehnika, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jutta</forename>
+        <surname>Feist-Kohler</surname>
+      </persName>
+      <resp>zoologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Ljuba</forename>
+        <surname>Fende</surname>
+      </persName>
+      <resp>tisk, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Ernst</forename>
+        <surname>Ferber</surname>
+      </persName>
+      <resp>vojaško področje (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Nikolaus</forename>
+        <surname>Flueler</surname>
+      </persName>
+      <resp>Švica (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Hannelore</forename>
+        <surname>Forster</surname>
+      </persName>
+      <resp>etnologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ulrich</forename>
+        <surname>Freitag</surname>
+      </persName>
+      <resp>kartografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <forename>Jerneja</forename>
+        <surname>Fridl</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>August</forename>
+        <surname>Fröschle-Firnmann</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Metka</forename>
+        <surname>Furlan</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>indoevropeistika, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Matej</forename>
+        <surname>Gabrovec</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Aleš</forename>
+        <surname>Galič</surname>
+      </persName>
+      <resp>civilno pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jože</forename>
+        <surname>Gasperič</surname>
+      </persName>
+      <resp>elektrotehnika, elektronika, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Tomaž</forename>
+        <surname>Gerden</surname>
+      </persName>
+      <resp>sodobna zgodovina, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jürgen</forename>
+        <surname>Gerstenmaier</surname>
+      </persName>
+      <resp>pedagogika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Elisabeth</forename>
+        <surname>Giese</surname>
+      </persName>
+      <resp>antična umetnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Gunter</forename>
+        <surname>Glauert</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Damir</forename>
+        <surname>Globočnik</surname>
+      </persName>
+      <resp>likovna umetnost, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Stephan</forename>
+        <nameLink>von</nameLink>
+        <surname>Gnielinski</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Tinka</forename>
+        <surname>Golob</surname>
+      </persName>
+      <resp>portugalska književnost, prevod naslovov posameznih del</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Klaus</forename>
+        <surname>Götze</surname>
+      </persName>
+      <resp>medicina, farmakologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Lutz</forename>
+        <surname>Götze</surname>
+      </persName>
+      <resp>jezikoslovje (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Peter</forename>
+        <surname>Gräf</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Stanko</forename>
+        <surname>Granda</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>rodoslovna debla, pregled</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dominik</forename>
+        <surname>Gregl</surname>
+      </persName>
+      <resp>letalstvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans Joachim</forename>
+        <surname>Gregor</surname>
+      </persName>
+      <resp>antropologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Vera</forename>
+        <surname>Gregorač</surname>
+      </persName>
+      <resp>glasba, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Peter</forename>
+        <surname>Grilc</surname>
+      </persName>
+      <resp>civilno pravo, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Erwin</forename>
+        <surname>Grötzbach</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Brigitte</forename>
+        <surname>Haberer</surname>
+      </persName>
+      <resp>nemška književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans</forename>
+        <surname>Halbey</surname>
+      </persName>
+      <resp>pisave, založništvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans-Joachim</forename>
+        <surname>Härtel</surname>
+      </persName>
+      <resp>književnost vzhodne in jugovzhodne Evrope (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Günther</forename>
+        <surname>Hartung</surname>
+      </persName>
+      <resp>kemija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Edgar</forename>
+        <surname>Harvolk</surname>
+      </persName>
+      <resp>etnologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Hilda</forename>
+        <surname>Hašaj</surname>
+      </persName>
+      <resp>nemška književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Ursula</forename>
+        <surname>Hermann</surname>
+      </persName>
+      <resp>tujke (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans</forename>
+        <surname>Heuser</surname>
+      </persName>
+      <resp>vinarstvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Helmut</forename>
+        <surname>Hiller</surname>
+      </persName>
+      <resp>pisave, založništvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Burkhard</forename>
+        <surname>Hofmeister</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Lena</forename>
+        <surname>Holmqvist</surname>
+      </persName>
+      <resp>nordijska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Klaus</forename>
+        <surname>Hormann</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Bogdan</forename>
+        <surname>Horvat</surname>
+      </persName>
+      <resp>zoologija/žuželke, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jana</forename>
+        <surname>Horvat</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>arheologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Štefan</forename>
+        <surname>Horvat</surname>
+      </persName>
+      <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Tatjana</forename>
+        <surname>Hosta</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Mauro</forename>
+        <surname>Hrvatin</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dieter</forename>
+        <surname>Huhn</surname>
+      </persName>
+      <resp>hematologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Božo</forename>
+        <surname>Iglič</surname>
+      </persName>
+      <resp>kemijska procesna tehnika, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Alojz</forename>
+        <surname>Ihan</surname>
+      </persName>
+      <resp>bakteriologija, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Breda</forename>
+        <surname>Ilich-Klančnik</surname>
+      </persName>
+      <resp>likovna umetnost, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Franc</forename>
+        <surname>Jakopin</surname>
+      </persName>
+      <resp>romunska književnost, prevod naslovov posameznih del</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Vid</forename>
+        <surname>Jakulin</surname>
+      </persName>
+      <resp>kazensko pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Anton</forename>
+        <surname>Janko</surname>
+      </persName>
+      <resp>nemška književnost, izbor gesel v nemškem geslovniku</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Marija</forename>
+        <surname>Javornik</surname>
+      </persName>
+      <resp>rodoslovna debla, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Fritz</forename>
+        <surname>Jensch</surname>
+        <roleName type="honorific" full="abb">M. A.</roleName>
+      </persName>
+      <resp>glasba (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Frane</forename>
+        <surname>Jerman</surname>
+      </persName>
+      <resp>filozofija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Boris</forename>
+        <surname>Jesih</surname>
+      </persName>
+      <resp>zgodovina, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Ludvik</forename>
+        <surname>Jošar</surname>
+      </persName>
+      <resp>protestantska teologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Miha</forename>
+        <surname>Juhart</surname>
+      </persName>
+      <resp>civilno pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Lidija</forename>
+        <surname>Jurman</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Branka</forename>
+        <surname>Kalenič-Ramšak</surname>
+      </persName>
+      <resp>španska književnost, prevod naslovov posameznih del</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans</forename>
+        <surname>Kaletsch</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Wilhelm</forename>
+        <surname>Kalff</surname>
+      </persName>
+      <resp>filozofija, psihologija, pedagogika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Ludvik</forename>
+        <surname>Kaluža</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Hartmut</forename>
+        <surname>Kamp</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Adolf</forename>
+        <surname>Karger</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Anne-Rose</forename>
+        <surname>Katz-Steiner</surname>
+      </persName>
+      <resp>film, gledališče, ples, mediji (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <forename>Bojan</forename>
+        <surname>Kavčič</surname>
+      </persName>
+      <resp>film, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Gunter</forename>
+        <surname>Keiz</surname>
+      </persName>
+      <resp>ribištvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Wilfried</forename>
+        <surname>Keller</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Günther</forename>
+        <surname>Kießling</surname>
+      </persName>
+      <resp>vojaško področje (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Vita</forename>
+        <surname>Kilar</surname>
+      </persName>
+      <resp>baltska, italijanska, novogrška, novolatinska, španska, portugalska, južnoameriška, romunska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Drago</forename>
+        <surname>Kladnik</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Milan</forename>
+        <surname>Klima</surname>
+      </persName>
+      <resp>anatomija, histologija, embriologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Inge-Lore</forename>
+        <surname>Kluge</surname>
+      </persName>
+      <resp>japonska književnost in umetnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Richard</forename>
+        <surname>Knerr</surname>
+      </persName>
+      <resp>fizika, matematika, igre (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Ida</forename>
+        <surname>Knez</surname>
+      </persName>
+      <resp>geografija, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Marija</forename>
+        <surname>Knez-Bergant</surname>
+      </persName>
+      <resp>šport, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Peter</forename>
+        <surname>Kobe</surname>
+      </persName>
+      <resp>kazensko pravo, priprava geslovnika</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Aleksander</forename>
+        <surname>Kogovšek</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Janja</forename>
+        <surname>Kogovšek</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>kras, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Suzana</forename>
+        <surname>Koncut</surname>
+      </persName>
+      <resp>romanska književnost, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Borut</forename>
+        <surname>Korun</surname>
+        <roleName type="professional" full="abb">dr. med.</roleName>
+      </persName>
+      <resp>indijanska ljudstva, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dušan</forename>
+        <surname>Kos</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>zgodovina, pisave, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Janko</forename>
+        <surname>Kos</surname>
+      </persName>
+      <resp>slovenska književnost, predlog novih gesel, geslo slovenska književnost</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Tinka</forename>
+        <surname>Kos</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans-Peter</forename>
+        <surname>Kosac</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Nataša</forename>
+        <surname>Koselj</surname>
+      </persName>
+      <resp>arhitektura, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Miha</forename>
+        <surname>Kosi</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>zgodovina, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Georg</forename>
+        <surname>Kossak</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Polona</forename>
+        <surname>Kostanjevec</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>izgovarjava</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Črt</forename>
+        <surname>Kostevc</surname>
+      </persName>
+      <resp>ekonomija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Adrijan</forename>
+        <surname>Košir</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geologija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Miha</forename>
+        <surname>Kovač</surname>
+      </persName>
+      <resp>založništvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Aleksandra</forename>
+        <surname>Kozarov</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Nina</forename>
+        <surname>Kozinc</surname>
+      </persName>
+      <resp>afriška umetnost, etnologija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Christoph</forename>
+        <surname>Kraiker</surname>
+      </persName>
+      <resp>psihologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Matej</forename>
+        <surname>Krajnc</surname>
+      </persName>
+      <resp>glasba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Metka</forename>
+        <surname>Kralj</surname>
+      </persName>
+      <resp>antropologija, biokemija, genetika, okolje, raziskovalci, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jörg</forename>
+        <surname>Krämer</surname>
+      </persName>
+      <resp>glasba (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Igor</forename>
+        <surname>Kranjc</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Fedor</forename>
+        <surname>Krejči</surname>
+      </persName>
+      <resp>medicina, preglednica o zastrupitvah</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Horst</forename>
+        <surname>Kreß</surname>
+      </persName>
+      <resp>embriologija, fiziologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ivan</forename>
+        <surname>Kristan</surname>
+      </persName>
+      <resp>ustavno pravo, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Marjana</forename>
+        <surname>Križaj</surname>
+      </persName>
+      <resp>ples, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Martina</forename>
+        <surname>Križaj-Ortar</surname>
+      </persName>
+      <resp>jezikoslovje, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Alojz</forename>
+        <surname>Križman</surname>
+      </persName>
+      <resp>splošna tehnika, strojništvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Gudrun</forename>
+        <surname>Krüger</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Samo</forename>
+        <surname>Krušič</surname>
+      </persName>
+      <resp>splošna religiologija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Annemarie</forename>
+        <surname>Kuhn-Wengenmayr</surname>
+      </persName>
+      <resp>umetnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Marko</forename>
+        <surname>Kumar</surname>
+      </persName>
+      <resp>tisk, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Primož</forename>
+        <surname>Kuret</surname>
+      </persName>
+      <resp>glasba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Fred</forename>
+        <surname>Kurt</surname>
+      </persName>
+      <resp>splošna biologija, zoologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dušan</forename>
+        <surname>Kuščer</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geologija, mineralogija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Samo</forename>
+        <surname>Kuščer</surname>
+      </persName>
+      <resp>računalništvo, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Michael</forename>
+        <surname>Lachner</surname>
+      </persName>
+      <resp>sinologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp edt">
+        <forename>Jaro</forename>
+        <surname>Lajovic</surname>
+        <roleName type="professional" full="abb">dr. med.</roleName>
+      </persName>
+      <resp>medicina, strokovna redakcija, fiziologija, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Amei</forename>
+        <surname>Lang</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Marjana</forename>
+        <surname>Lavrič</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Georg</forename>
+        <surname>Ledig</surname>
+      </persName>
+      <resp>sociologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Karl</forename>
+        <surname>Lenz</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Gorazd</forename>
+        <surname>Lešnjak</surname>
+      </persName>
+      <resp>matematika, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Barbara</forename>
+        <surname>Linner</surname>
+      </persName>
+      <resp>judaistika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Wolfgang</forename>
+        <surname>Lippert</surname>
+      </persName>
+      <resp>botanika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Gorazd</forename>
+        <surname>Lojen</surname>
+      </persName>
+      <resp>splošna tehnika, strojništvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Janko</forename>
+        <surname>Lojen</surname>
+      </persName>
+      <resp>splošna tehnika, strojništvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Milan</forename>
+        <surname>Lovka</surname>
+      </persName>
+      <resp>biologija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Janez</forename>
+        <surname>Luštrek</surname>
+      </persName>
+      <resp>denarne enote, preglednica</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Breda</forename>
+        <surname>Luthar</surname>
+      </persName>
+      <resp>mediji, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Oto</forename>
+        <surname>Luthar</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>zgodovina, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jože</forename>
+        <surname>Maček</surname>
+      </persName>
+      <resp>fitomedicina, kmetijstvo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Dora</forename>
+        <surname>Mali</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Marko</forename>
+        <surname>Marinčič</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>antična zgodovina, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ljubica</forename>
+        <surname>Marjanovič Umek</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jürgen</forename>
+        <surname>Markl</surname>
+      </persName>
+      <resp>fiziologija, citologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Tadej</forename>
+        <surname>Markun</surname>
+      </persName>
+      <resp>elektronika, kemijska procesna tehnika, lesarstvo, regulacijska tehnika, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Vanesa</forename>
+        <surname>Matajc</surname>
+      </persName>
+      <resp>češka, poljska, hrvaška, bosanska, jugoslovanska, ruska, bolgarska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Marijan</forename>
+        <surname>Medič</surname>
+      </persName>
+      <resp>lesarstvo, pregled prevoda, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Zdenko</forename>
+        <surname>Medveš</surname>
+      </persName>
+      <resp>pedagogika, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Duška</forename>
+        <surname>Meh</surname>
+      </persName>
+      <resp>medicina, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Franc</forename>
+        <surname>Merzelj</surname>
+      </persName>
+      <resp>lesarstvo, pregled prevoda, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Blaž</forename>
+        <surname>Mesec</surname>
+      </persName>
+      <resp>psihologija, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Adelheid</forename>
+        <surname>Mette</surname>
+      </persName>
+      <resp>indologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Thomas</forename>
+        <surname>Metzger</surname>
+      </persName>
+      <resp>sociologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Helena</forename>
+        <surname>Mihelčič</surname>
+      </persName>
+      <resp>ekonomija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Miran</forename>
+        <surname>Mihelčič</surname>
+      </persName>
+      <resp>ekonomija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Vekoslav</forename>
+        <surname>Mihevc</surname>
+      </persName>
+      <resp>lesarstvo, pregled prevoda, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Mira</forename>
+        <surname>Miladinovič-Zalaznik</surname>
+      </persName>
+      <resp>nemška književnost, izbor gesel v nemškem geslovniku</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Jasna</forename>
+        <surname>Milinkovič</surname>
+      </persName>
+      <resp>šport, igre, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Klaus</forename>
+        <surname>Mittermaier</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Max</forename>
+        <surname>Mittler</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Barbara</forename>
+        <surname>Modec</surname>
+      </persName>
+      <resp>kemija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dorothée</forename>
+        <surname>Müller</surname>
+      </persName>
+      <resp>evropska umetnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans-Peter</forename>
+        <surname>Müller</surname>
+      </persName>
+      <resp>teologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Rainer A.</forename>
+        <surname>Müller</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Stefan</forename>
+        <surname>Müller-Kunz</surname>
+      </persName>
+      <resp>Švica (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Brane</forename>
+        <surname>Nastran</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Karel</forename>
+        <surname>Natek</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, oceanografija, kartografija, raziskovalci, izbor gesel v nemških geslovnikih, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Henrik</forename>
+        <surname>Neubauer</surname>
+        <roleName type="professional" full="abb">dr. med.</roleName>
+      </persName>
+      <resp>ples, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Claus</forename>
+        <surname>Niedermaier</surname>
+      </persName>
+      <resp>podjetja (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Irena</forename>
+        <surname>Novak-Popov</surname>
+      </persName>
+      <resp>slovenska književnost, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Marianne</forename>
+        <surname>Nuß</surname>
+      </persName>
+      <resp>ljudstva (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Otto</forename>
+        <surname>Oberholzer</surname>
+      </persName>
+      <resp>nordijska književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Maja</forename>
+        <surname>Ondračka</surname>
+      </persName>
+      <resp>fizika, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Janez</forename>
+        <surname>Orešnik</surname>
+      </persName>
+      <resp>jeziki, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Milan</forename>
+        <surname>Orožen Adamič</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, nova gesla, sodelovanje pri pripravi zemljevidov</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Štefan</forename>
+        <surname>Oštir</surname>
+      </persName>
+      <resp>kmetijstvo, mlekarstvo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <forename>Damjan J.</forename>
+        <surname>Ovsec</surname>
+      </persName>
+      <resp>slovanska in slovenska mitologija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Reinhard</forename>
+        <surname>Paesler</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Andrej</forename>
+        <surname>Paulin</surname>
+      </persName>
+      <resp>metalurgija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Jože</forename>
+        <surname>Pavlič Damijan</surname>
+      </persName>
+      <resp>ekonomija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <forename>Franc</forename>
+        <surname>Pavlin</surname>
+      </persName>
+      <resp>kmetijstvo, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Primož</forename>
+        <surname>Pavlin</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl wrt edt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Miha</forename>
+        <surname>Pavšek</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod zemljevidov, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Franc</forename>
+        <surname>Pečelin</surname>
+      </persName>
+      <resp>vojaško področje, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Drago</forename>
+        <surname>Perko</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Klaus</forename>
+        <surname>Pester</surname>
+      </persName>
+      <resp>poklici (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Zdravko</forename>
+        <surname>Petkovšek</surname>
+      </persName>
+      <resp>meteorologija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Wolfgang</forename>
+        <surname>Pfeiffer</surname>
+      </persName>
+      <resp>zoologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ulrich</forename>
+        <surname>Pietrusky</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Tomislav</forename>
+        <surname>Pirc</surname>
+      </persName>
+      <resp>glasba, pregled gesel, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Saša</forename>
+        <surname>Pirkmaier</surname>
+      </persName>
+      <resp>lesarstvo, pregled prevoda, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Mario</forename>
+        <surname>Pleničar</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geologija, mineralogija, paleontologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Andrej</forename>
+        <surname>Pleterski</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>arheologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Klemen</forename>
+        <surname>Podobnik</surname>
+      </persName>
+      <resp>pravo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Aleš</forename>
+        <surname>Pogačnik</surname>
+      </persName>
+      <resp>filozofija, strokovna redakcija, nova gesla, glasba, pregled gesel, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Jelka</forename>
+        <surname>Pogačnik</surname>
+      </persName>
+      <resp>koordinacija avtorjev za področje zoologije in botanike</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dražigost</forename>
+        <surname>Pokorn</surname>
+      </persName>
+      <resp>medicina, pregled gesel o prehrani</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ada</forename>
+        <surname>Polajnar-Paučnik</surname>
+      </persName>
+      <resp>civilno pravo, priprava geslovnika</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Milena</forename>
+        <surname>Polanič</surname>
+      </persName>
+      <resp>indijska, japonska, kitajska, orientalska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Albrecht</forename>
+        <roleName type="nobility">Freiherr</roleName>
+        <nameLink>von</nameLink>
+        <surname>Pölnitz</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ingeborg</forename>
+        <nameLink>von</nameLink>
+        <surname>Poser und Groß-Naedlitz</surname>
+      </persName>
+      <resp>živilska tehnologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Jure</forename>
+        <surname>Potokar</surname>
+      </persName>
+      <resp>glasba, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Francka</forename>
+        <surname>Premk</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>judovska književnost, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Helmut</forename>
+        <surname>Presser</surname>
+      </persName>
+      <resp>pisave, založništvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Holger</forename>
+        <surname>Preuschoft</surname>
+      </persName>
+      <resp>antropologija, paleontologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Signe</forename>
+        <surname>Preuschoft</surname>
+      </persName>
+      <resp>psihologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Leo</forename>
+        <surname>Prijs</surname>
+      </persName>
+      <resp>judaistika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Marko</forename>
+        <surname>Prpič</surname>
+      </persName>
+      <resp>RTV, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Ivan</forename>
+        <surname>Pucko</surname>
+      </persName>
+      <resp>vzhodna Cerkev, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Adam</forename>
+        <surname>Quintus</surname>
+      </persName>
+      <resp>tehnika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Nuša</forename>
+        <surname>Radinja</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <forename>Breda</forename>
+        <surname>Rajar</surname>
+      </persName>
+      <resp>moda, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Zdenko</forename>
+        <surname>Rajher</surname>
+      </persName>
+      <resp>vinarstvo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Pavla</forename>
+        <surname>Ranzinger</surname>
+      </persName>
+      <resp>astronomija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Josef H.</forename>
+        <surname>Reichholf</surname>
+      </persName>
+      <resp>ekologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Peter</forename>
+        <surname>Repolusk</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jože</forename>
+        <surname>Resnik</surname>
+      </persName>
+      <resp>lesarstvo, pregled prevoda, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Tatjana</forename>
+        <surname>Rijavec</surname>
+      </persName>
+      <resp>tekstilstvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Gislind M.</forename>
+        <surname>Ritz</surname>
+      </persName>
+      <resp>etnologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Albrecht</forename>
+        <surname>Roeseler</surname>
+      </persName>
+      <resp>glasba (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Horst-Hennek</forename>
+        <surname>Rohlfs</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Attila J.</forename>
+        <surname>Roos</surname>
+      </persName>
+      <resp>tehnika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Wolfgang</forename>
+        <surname>Rössig</surname>
+      </persName>
+      <resp>romanska književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Veronika</forename>
+        <surname>Rot</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Janez</forename>
+        <surname>Rotar</surname>
+      </persName>
+      <resp>gesla bosanska, hrvaška, makedonska, srbska in črnogorska književnost</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Rainer</forename>
+        <surname>Roth</surname>
+      </persName>
+      <resp>meteorologija, klimatologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Vinko</forename>
+        <surname>Rozman</surname>
+      </persName>
+      <resp>lesarstvo, pregled prevoda, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Paul</forename>
+        <surname>Rump</surname>
+      </persName>
+      <resp>gospodarstvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Karl</forename>
+        <surname>Ruppert</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Lidija</forename>
+        <surname>Saje</surname>
+      </persName>
+      <resp>igre, prehrana, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Marija</forename>
+        <surname>Saksida</surname>
+      </persName>
+      <resp>elektrotehnika, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Tomaž</forename>
+        <surname>Saksida</surname>
+      </persName>
+      <resp>elektrotehnika, kemijska procesna tehnika, podjetja, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <forename>Irena</forename>
+        <surname>Samide</surname>
+      </persName>
+      <resp>gledališče, založništvo, germanska književnost prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Karl-Ferdinand</forename>
+        <surname>Schädler</surname>
+      </persName>
+      <resp>afriška umetnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Peter-Jochen</forename>
+        <surname>Schäfer</surname>
+      </persName>
+      <resp>meteorologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Heinz</forename>
+        <surname>Schamp</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Erhard</forename>
+        <surname>Schiefer</surname>
+      </persName>
+      <resp>ugrofinska književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Helmut</forename>
+        <surname>Schindler</surname>
+      </persName>
+      <resp>predkolumbijske kulture (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Klara</forename>
+        <surname>Schreiner</surname>
+      </persName>
+      <resp>psihologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Lothar</forename>
+        <surname>Schuckert</surname>
+      </persName>
+      <resp>zgodovina (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Walter</forename>
+        <surname>Schumann</surname>
+      </persName>
+      <resp>geologija, mineralogija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Gabrijel</forename>
+        <surname>Seljak</surname>
+      </persName>
+      <resp>botanika/glive, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jurij</forename>
+        <surname>Senegačnik</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Vladimir</forename>
+        <surname>Simič</surname>
+      </persName>
+      <resp>pravna zgodovina, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Aleksander</forename>
+        <surname>Sitar</surname>
+      </persName>
+      <resp>slovenski znanstveniki, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ignac</forename>
+        <surname>Sivec</surname>
+      </persName>
+      <resp>zoologija/žuželke, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Boris</forename>
+        <surname>Sket</surname>
+      </persName>
+      <resp>posamezni prispevki</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Peter</forename>
+        <surname>Skoberne</surname>
+      </persName>
+      <resp>botanika, prevod, priredba, nova gesla, okolje, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Andrej E.</forename>
+        <surname>Skubic</surname>
+      </persName>
+      <resp>jezikoslovje, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ingrid</forename>
+        <surname>Slavec-Gradišnik</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>etnologija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Nataša</forename>
+        <surname>Smolar</surname>
+      </persName>
+      <resp>botanika/alge, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Vid</forename>
+        <surname>Snoj</surname>
+      </persName>
+      <resp>splošna religiologija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ciril</forename>
+        <surname>Sorč</surname>
+      </persName>
+      <resp>katoliška teologija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Robert</forename>
+        <surname>Spengler</surname>
+      </persName>
+      <resp>tehnika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Walter</forename>
+        <surname>Sperling</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Marija</forename>
+        <surname>Stankovič</surname>
+      </persName>
+      <resp>tekstil, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Milutin</forename>
+        <surname>Stankovič</surname>
+      </persName>
+      <resp>tekstil, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Lovro</forename>
+        <surname>Stanovnik</surname>
+      </persName>
+      <resp>farmakologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf wfw">
+        <forename>Ana</forename>
+        <surname>Starešinič</surname>
+      </persName>
+      <resp>lektorska navodila, lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Thomas</forename>
+        <surname>Steib</surname>
+      </persName>
+      <resp>vrtnarstvo (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Reinhard</forename>
+        <surname>Steiner</surname>
+      </persName>
+      <resp>umetnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Janez</forename>
+        <surname>Stergar</surname>
+      </persName>
+      <resp>urednik za zgodovino, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Rok</forename>
+        <surname>Stergar</surname>
+      </persName>
+      <resp>zgodovina, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Sonja</forename>
+        <surname>Stergaršek</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>angleška in francoska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Clemens Maria</forename>
+        <surname>Steuer</surname>
+      </persName>
+      <resp>Avstrija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Heinz</forename>
+        <surname>Steuer</surname>
+      </persName>
+      <resp>geografija, Avstrija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Gustav</forename>
+        <surname>Stratil-Sauer</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Renate</forename>
+        <surname>Straube</surname>
+      </persName>
+      <resp>zgodovina odkritij (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <forename>Alenka</forename>
+        <surname>Strdin</surname>
+      </persName>
+      <resp>medicina, prevod, priredba, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Jelka</forename>
+        <surname>Strgar</surname>
+      </persName>
+      <resp>botanika, vrtnarstvo, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Đurđa</forename>
+        <surname>Strsoglavec</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Milena</forename>
+        <surname>Suwa Stanojevič</surname>
+      </persName>
+      <resp>prehrana, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Polonca</forename>
+        <surname>Svetlin-Gvardjančič</surname>
+      </persName>
+      <resp>ugrofinska književnost, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Marjeta</forename>
+        <surname>Šašel Kos</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>antična zgodovina, priprava geslovnika, pregled gesel</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Marjan</forename>
+        <surname>Šimenc</surname>
+      </persName>
+      <resp>filozofija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Goran</forename>
+        <surname>Šiška</surname>
+      </persName>
+      <resp>pravo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Alenka</forename>
+        <surname>Šivic-Dular</surname>
+      </persName>
+      <resp>jeziki, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Neva</forename>
+        <surname>Šlibar</surname>
+      </persName>
+      <resp>nemška književnost, izbor gesel v nemškem geslovniku</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Zmago</forename>
+        <surname>Šmitek</surname>
+      </persName>
+      <resp>ljudstva, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Franci</forename>
+        <surname>Štampar</surname>
+      </persName>
+      <resp>kmetijstvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Marija</forename>
+        <surname>Štefančič</surname>
+      </persName>
+      <resp>antropologija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Nataša</forename>
+        <surname>Štefanič</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Nikolaj</forename>
+        <surname>Štritof</surname>
+      </persName>
+      <resp>astronomija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Pavla</forename>
+        <surname>Štrukelj</surname>
+      </persName>
+      <resp>neevropske umetnosti, kulture in religije, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jasna</forename>
+        <surname>Štrus</surname>
+      </persName>
+      <resp>citologija, embriologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Anton</forename>
+        <surname>Štuhec</surname>
+      </persName>
+      <resp>strojništvo, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ivan</forename>
+        <surname>Štuhec</surname>
+      </persName>
+      <resp>etologija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Matjaž</forename>
+        <surname>Štuhec</surname>
+      </persName>
+      <resp>fizika, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Hanka</forename>
+        <surname>Štular</surname>
+      </persName>
+      <resp>likovna umetnost, prevod, priredba, nova gesla, dodatki o umetnostnozgodovinskih spomenikih v Sloveniji</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Kazimir</forename>
+        <surname>Tarman</surname>
+      </persName>
+      <resp>ekologija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Carel</forename>
+        <surname>Ter Haar</surname>
+      </persName>
+      <resp>nizozemska književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Wolf</forename>
+        <surname>Tietze</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Mihael Jožef</forename>
+        <surname>Toman</surname>
+      </persName>
+      <resp>zoologija/ribe, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Gerhard</forename>
+        <surname>Tomczak</surname>
+      </persName>
+      <resp>oceanografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Maja</forename>
+        <surname>Topole</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, prevod zemljevidov</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Nikolaj</forename>
+        <surname>Torelli</surname>
+      </persName>
+      <resp>lesarstvo, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Lothar</forename>
+        <surname>Träger</surname>
+      </persName>
+      <resp>biokemija, fiziologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <forename>Borut</forename>
+        <surname>Trapečar</surname>
+        <roleName type="professional" full="abb">dr. Vet. Med.</roleName>
+      </persName>
+      <resp>veterina, zoologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Alfred</forename>
+        <surname>Trenz</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>antična zgodovina, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Vera</forename>
+        <surname>Troha</surname>
+      </persName>
+      <resp>italijanska književnost, prevod naslovov posameznih del</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Peter</forename>
+        <surname>Trontelj</surname>
+      </persName>
+      <resp>zoologija/ptiči, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ivan</forename>
+        <surname>Turk</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>arheologija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ivan</forename>
+        <surname>Turk</surname>
+      </persName>
+      <resp>ekonomija, strokovna redakcija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dragica</forename>
+        <surname>Turnšek</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geologija, mineralogija, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Miroslav</forename>
+        <surname>Ulčar</surname>
+      </persName>
+      <resp>vojaštvo, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Mimi</forename>
+        <surname>Urbanc</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>geografija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl edt">
+        <forename>Marko</forename>
+        <surname>Urbanija</surname>
+      </persName>
+      <resp>katoliška teologija, religija, mitologija, prevod, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Pavla</forename>
+        <surname>Uršič-Kunej</surname>
+      </persName>
+      <resp>koordinacija avtorjev za področje glasbe</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Amanda</forename>
+        <surname>Valič</surname>
+      </persName>
+      <resp>ribištvo, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Manfred</forename>
+        <surname>Veit</surname>
+        <roleName type="honorific" full="abb">M. A.</roleName>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Friedrich</forename>
+        <surname>Vetter</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <forename>Štefan</forename>
+        <surname>Vevar</surname>
+      </persName>
+      <resp>gledališče, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ksenija H.</forename>
+        <surname>Vidmar</surname>
+      </persName>
+      <resp>sociologija, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Nives</forename>
+        <surname>Vidrih</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Nada</forename>
+        <surname>Vilhar</surname>
+      </persName>
+      <resp>zgodovina, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Tomo</forename>
+        <surname>Virk</surname>
+      </persName>
+      <resp>urednik za književnost, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Jože</forename>
+        <surname>Vogrinc</surname>
+      </persName>
+      <resp>sociologija, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="adp wrt com">
+        <forename>Mateja</forename>
+        <surname>Vraničar</surname>
+      </persName>
+      <resp>ekonomija, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Barbara</forename>
+        <surname>Vrečko</surname>
+      </persName>
+      <resp>mednarodno pravo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Tone</forename>
+        <surname>Vrhovnik Straka</surname>
+      </persName>
+      <resp>književnost, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dani</forename>
+        <surname>Vrhovšek</surname>
+      </persName>
+      <resp>botanika/alge, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Peter P.</forename>
+        <surname>Waller</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Thomas</forename>
+        <surname>Weyh</surname>
+      </persName>
+      <resp>tehnika (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Hans-Theo</forename>
+        <surname>Weyhofen</surname>
+      </persName>
+      <resp>katoliška teologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Ulrich</forename>
+        <surname>Wieczorek</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Herbert</forename>
+        <surname>Wiesner</surname>
+      </persName>
+      <resp>nemška književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dieter</forename>
+        <surname>Witt</surname>
+      </persName>
+      <resp>živilska tehnologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Klaus-Jürgen</forename>
+        <surname>Zaadhof</surname>
+      </persName>
+      <resp>bakteriologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Nevenka</forename>
+        <surname>Zabavnik-Cmok</surname>
+      </persName>
+      <resp>živinoreja, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <forename>Igor</forename>
+        <surname>Zabel</surname>
+      </persName>
+      <resp>likovna umetnost, strokovna redakcija</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <forename>Irena</forename>
+        <surname>Zavrl</surname>
+      </persName>
+      <resp>ekonomija, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Heinrich</forename>
+        <surname>Zech</surname>
+      </persName>
+      <resp>šport (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Rolf Andreas</forename>
+        <surname>Zell</surname>
+      </persName>
+      <resp>genetika, citologija, hematologija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <forename>Damjana</forename>
+        <surname>Zelnik</surname>
+      </persName>
+      <resp>zgodovina, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <forename>Renate</forename>
+        <surname>Zeschnitz</surname>
+      </persName>
+      <resp>anglosaška književnost (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Aleksander</forename>
+        <surname>Zidanšek</surname>
+      </persName>
+      <resp>fizika, prevod</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Heinz-Gerhard</forename>
+        <surname>Zimpel</surname>
+      </persName>
+      <resp>geografija (pri nemški izdaji)</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Janez</forename>
+        <surname>Zor</surname>
+      </persName>
+      <resp>glagolica in cirilica, preglednica</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Majda</forename>
+        <surname>Zorec-Karlovšek</surname>
+      </persName>
+      <resp>kemija, prevod, priredba</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Barbara</forename>
+        <surname>Zupan Rogelj</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="prf">
+        <forename>Aleksander</forename>
+        <surname>Zupanc</surname>
+      </persName>
+      <resp>lektoriranje</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt com">
+        <roleName type="honorific" full="abb">mag.</roleName>
+        <forename>Zvonka</forename>
+        <surname>Zupanič-Slavec</surname>
+        <roleName type="professional" full="abb">dr. med.</roleName>
+      </persName>
+      <resp>slovenski zdravniki, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt tad">
+        <forename>Milojka</forename>
+        <surname>Žalik Huzjan</surname>
+        <affiliation>ZRC SAZU</affiliation>
+      </persName>
+      <resp>navodila za oblikovanje gesel in računalniška obdelava gesel;koordinacija med DZS in ZRC SAZU ob prvi knjižni izdaji</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="edt">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Franci</forename>
+        <surname>Žibert</surname>
+      </persName>
+      <resp>ekonomija, strokovna redakcija za področje javnih financ</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="trl adp wrt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Dejan</forename>
+        <surname>Žlajpah</surname>
+      </persName>
+      <resp>gradbeništvo, računalništvo, prevod, priredba, nova gesla</resp>
+    </respStmt>
+    <respStmt>
+      <persName role="wrt edt com">
+        <roleName type="honorific" full="abb">dr.</roleName>
+        <forename>Martin</forename>
+        <surname>Žnideršič</surname>
+      </persName>
+      <resp>založništvo, strokovna redakcija, nova gesla</resp>
+    </respStmt>
+  </resptStmt>
 
 </titleStmt>
