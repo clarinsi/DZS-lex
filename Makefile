@@ -14,7 +14,7 @@ test-next-large:
 	$s -xsl:Scripts/dzs2tei-next.xsl Lexicon/DZS-lex.xml > Lexicon/DZS-lex.test.xml
 	$j TEI/tei_dzslex.rng Lexicon/DZS-lex.test.xml
 test-classla:
-	${venv}; ${python} < Sample/test.txt
+	${venv}; python < Sample/test.txt
 
 
 #Dump text one word per line from original and TEI and comapre
@@ -34,8 +34,7 @@ sample-conll:
 	Scripts/merge-conllu.pl Sample/DZS-lex-sample.meta.tmp < Sample/DZS-lex-sample.bare.conllu > Sample/DZS-lex-sample.conllu
 	rm Sample/DZS-lex-sample.bare.conllu Sample/DZS-lex-sample.meta.tmp
 sample-ana:
-	#${venv}; ${python} Scripts/anno.py < Sample/DZS-lex-sample.txt > Sample/DZS-lex-sample.bare.conllu
-	${python} Scripts/anno.py < Sample/DZS-lex-sample.txt > Sample/DZS-lex-sample.bare.conllu
+	${venv}; python Scripts/anno.py < Sample/DZS-lex-sample.txt > Sample/DZS-lex-sample.bare.conllu
 	#rm Sample/DZS-lex-sample.txt
 sample-tei2txt:
 	$s -xsl:Scripts/tei2txt.xsl Sample/DZS-lex-sample.body.xml > Sample/DZS-lex-sample.txt

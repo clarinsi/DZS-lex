@@ -507,81 +507,77 @@ Eskimi	Eskim-s	Npmpn	Slmmi	PROPN	Case=Nom Gender=Masc Number=Plur	38	appos	kultu
 <headword>
 Chesterfield	Chesterfield-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1	root	_	_	_	_	_	0
 </headword>
-[	[-u	Z	U	PUNCT	_	2	punct	čést	Xf	Nj	X	Foreign=Yes	3
+[	[-u	Z	U	PUNCT	_	2	punct	čéstərfild	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	3
 <g/>
-čést	čést-n	Xf	Nj	X	Foreign=Yes	3	appos	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+čéstərfild	čéstərfild-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	3	appos	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-ə	ə-u	Z	U	PUNCT	_	4	punct	rfild	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
+-	--u	Z	U	PUNCT	_	4	punct	čéstərfild	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	3
 <g/>
-rfild	rfild-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5	appos	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+]	]-u	Z	U	PUNCT	_	5	punct	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
--	--u	Z	U	PUNCT	_	6	punct	rfild	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
-<g/>
-]	]-u	Z	U	PUNCT	_	7	punct	rfild	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
-<g/>
-,	,-u	Z	U	PUNCT	_	8	punct	mesto	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	9
-mesto	mesto-s	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	9	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-v	v-d	Sl	Dm	ADP	Case=Loc	10	case	Britanija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	12
+,	,-u	Z	U	PUNCT	_	6	punct	mesto	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	7
+mesto	mesto-s	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	7	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+v	v-d	Sl	Dm	ADP	Case=Loc	8	case	Britanija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	10
 <name type="LOC">
-Veliki	velik-p	Agpfsl	Ppnzem	ADJ	Case=Loc Degree=Pos Gender=Fem Number=Sing	11	amod	Britanija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	12
-Britaniji	Britanija-s	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	12	nmod	mesto	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	9
+Veliki	velik-p	Agpfsl	Ppnzem	ADJ	Case=Loc Degree=Pos Gender=Fem Number=Sing	9	amod	Britanija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	10
+Britaniji	Britanija-s	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	10	nmod	mesto	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	7
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	13	punct	Anglija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	16
-v	v-d	Sl	Dm	ADP	Case=Loc	14	case	Anglija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	16
-srednji	srednji-p	Agpfsl	Ppnzem	ADJ	Case=Loc Degree=Pos Gender=Fem Number=Sing	15	amod	Anglija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	16
+,	,-u	Z	U	PUNCT	_	11	punct	Anglija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	14
+v	v-d	Sl	Dm	ADP	Case=Loc	12	case	Anglija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	14
+srednji	srednji-p	Agpfsl	Ppnzem	ADJ	Case=Loc Degree=Pos Gender=Fem Number=Sing	13	amod	Anglija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	14
 <name type="LOC">
-Angliji	Anglija-s	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	16	conj	Britanija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	12
+Angliji	Anglija-s	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	14	conj	Britanija	Npfsl	Slzem	PROPN	Case=Loc Gender=Fem Number=Sing	10
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	17	punct	grofija	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	19
-v	v-d	Sl	Dm	ADP	Case=Loc	18	case	grofija	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	19
-grofiji	grofija-s	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	19	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+,	,-u	Z	U	PUNCT	_	15	punct	grofija	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	17
+v	v-d	Sl	Dm	ADP	Case=Loc	16	case	grofija	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	17
+grofiji	grofija-s	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	17	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <name type="LOC">
-Derbyshire	Derbyshire-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	20	nmod	grofija	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	19
+Derbyshire	Derbyshire-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	18	nmod	grofija	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	17
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	21	punct	reka	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
-ob	ob-d	Sl	Dm	ADP	Case=Loc	22	case	reka	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
-reki	reka-s	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+,	,-u	Z	U	PUNCT	_	19	punct	reka	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
+ob	ob-d	Sl	Dm	ADP	Case=Loc	20	case	reka	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
+reki	reka-s	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <name type="LOC">
-Rother	Rother-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	24	nmod	reka	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
+Rother	Rother-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22	nmod	reka	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	25	punct	j.	Y	O	X	Abbr=Yes	26
-j.	j.-o	Y	O	X	Abbr=Yes	26	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-od	od-d	Sg	Dr	ADP	Case=Gen	27	case	Sheffield	Npmsg	Slmer	PROPN	Case=Gen Gender=Masc Number=Sing	28
+,	,-u	Z	U	PUNCT	_	23	punct	j.	Y	O	X	Abbr=Yes	24
+j.	j.-o	Y	O	X	Abbr=Yes	24	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+od	od-d	Sg	Dr	ADP	Case=Gen	25	case	Sheffield	Npmsg	Slmer	PROPN	Case=Gen Gender=Masc Number=Sing	26
 <name type="LOC">
-Sheffielda	Sheffield-s	Npmsg	Slmer	PROPN	Case=Gen Gender=Masc Number=Sing	28	nmod	j.	Y	O	X	Abbr=Yes	26
+Sheffielda	Sheffield-s	Npmsg	Slmer	PROPN	Case=Gen Gender=Masc Number=Sing	26	nmod	j.	Y	O	X	Abbr=Yes	24
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	29	punct	preb.	Y	O	X	Abbr=Yes	31
-70.000	70.000-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	30	nummod	preb.	Y	O	X	Abbr=Yes	31
-preb.	preb.-o	Y	O	X	Abbr=Yes	31	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-(	(-u	Z	U	PUNCT	_	32	punct	aglomeracija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	33
+,	,-u	Z	U	PUNCT	_	27	punct	preb.	Y	O	X	Abbr=Yes	29
+70.000	70.000-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	28	nummod	preb.	Y	O	X	Abbr=Yes	29
+preb.	preb.-o	Y	O	X	Abbr=Yes	29	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+(	(-u	Z	U	PUNCT	_	30	punct	aglomeracija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	31
 <g/>
-aglomeracija	aglomeracija-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	33	appos	preb.	Y	O	X	Abbr=Yes	31
-127.000	127.000-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	34	nummod	aglomeracija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	33
+aglomeracija	aglomeracija-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	31	appos	preb.	Y	O	X	Abbr=Yes	29
+127.000	127.000-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	32	nummod	aglomeracija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	31
 <g/>
-)	)-u	Z	U	PUNCT	_	35	punct	aglomeracija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	33
+)	)-u	Z	U	PUNCT	_	33	punct	aglomeracija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	31
 <g/>
-;	;-u	Z	U	PUNCT	_	36	punct	rudnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	37
-rudniki	rudnik-s	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	37	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-železove	železov-p	Aspfsg	Psnzer	ADJ	Case=Gen Degree=Pos Gender=Fem Number=Sing Poss=Yes	38	amod	ruda	Ncfsg	Sozer	NOUN	Case=Gen Gender=Fem Number=Sing	39
-rude	ruda-s	Ncfsg	Sozer	NOUN	Case=Gen Gender=Fem Number=Sing	39	nmod	rudnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	37
-in	in-v	Cc	Vp	CCONJ	_	40	cc	premogovnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	41
-premogovniki	premogovnik-s	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	41	conj	rudnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	37
+;	;-u	Z	U	PUNCT	_	34	punct	rudnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	35
+rudniki	rudnik-s	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	35	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+železove	železov-p	Aspfsg	Psnzer	ADJ	Case=Gen Degree=Pos Gender=Fem Number=Sing Poss=Yes	36	amod	ruda	Ncfsg	Sozer	NOUN	Case=Gen Gender=Fem Number=Sing	37
+rude	ruda-s	Ncfsg	Sozer	NOUN	Case=Gen Gender=Fem Number=Sing	37	nmod	rudnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	35
+in	in-v	Cc	Vp	CCONJ	_	38	cc	premogovnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	39
+premogovniki	premogovnik-s	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	39	conj	rudnik	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	35
 <g/>
-,	,-u	Z	U	PUNCT	_	42	punct	industrija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	48
-strojna	strojen-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	43	amod	industrija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	48
+,	,-u	Z	U	PUNCT	_	40	punct	industrija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	46
+strojna	strojen-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	41	amod	industrija	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	46
 <g/>
-,	,-u	Z	U	PUNCT	_	44	punct	kemijski	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	45
-kemijska	kemijski-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	45	conj	strojen	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	43
-in	in-v	Cc	Vp	CCONJ	_	46	cc	tekstilen	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	47
-tekstilna	tekstilen-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	47	conj	strojen	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	43
-industrija	industrija-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	48	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+,	,-u	Z	U	PUNCT	_	42	punct	kemijski	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	43
+kemijska	kemijski-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	43	conj	strojen	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	41
+in	in-v	Cc	Vp	CCONJ	_	44	cc	tekstilen	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	45
+tekstilna	tekstilen-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	45	conj	strojen	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	41
+industrija	industrija-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	46	list	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-.	.-u	Z	U	PUNCT	_	49	punct	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+.	.-u	Z	U	PUNCT	_	47	punct	Chesterfield	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 </s>
 </p>
 </text>
@@ -671,48 +667,44 @@ ustanovljena	ustanovljen-p	Appfsn	Pdnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Numb
 <headword>
 Dagerman	Dagerman-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1	root	_	_	_	_	_	0
 </headword>
-[	[-u	Z	U	PUNCT	_	2	punct	dág	Xf	Nj	X	Foreign=Yes	3
+[	[-u	Z	U	PUNCT	_	2	punct	dágərman	Xf	Nj	X	Foreign=Yes	3
 <g/>
-dág	dág-n	Xf	Nj	X	Foreign=Yes	3	flat:name	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+dágərman	dágərman-n	Xf	Nj	X	Foreign=Yes	3	flat:name	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-ə	ə-u	Z	U	PUNCT	_	4	punct	rman	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
+]	]-u	Z	U	PUNCT	_	4	punct	dágərman	Xf	Nj	X	Foreign=Yes	3
 <g/>
-rman	rman-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-<g/>
-]	]-u	Z	U	PUNCT	_	6	punct	rman	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
-<g/>
-,	,-u	Z	U	PUNCT	_	7	punct	Stig	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	8
+,	,-u	Z	U	PUNCT	_	5	punct	Stig	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6
 <name type="PER">
-Stig	Stig-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	8	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-Halvard	Halvard-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	9	flat:name	Stig	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	8
+Stig	Stig-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+Halvard	Halvard-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	7	flat:name	Stig	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	10	punct	pripovednik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12
-švedski	švedski-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	11	amod	pripovednik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12
-pripovednik	pripovednik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+,	,-u	Z	U	PUNCT	_	8	punct	pripovednik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	10
+švedski	švedski-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	9	amod	pripovednik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	10
+pripovednik	pripovednik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	10	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-,	,-u	Z	U	PUNCT	_	13	punct	dramatik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	14
-dramatik	dramatik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	14	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-in	in-v	Cc	Vp	CCONJ	_	15	cc	lirik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	16
-lirik	lirik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	16	conj	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+,	,-u	Z	U	PUNCT	_	11	punct	dramatik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12
+dramatik	dramatik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+in	in-v	Cc	Vp	CCONJ	_	13	cc	lirik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	14
+lirik	lirik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	14	conj	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-,	,-u	Z	U	PUNCT	_	17	punct	ålvkarleby	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	20
-*	*-u	Z	U	PUNCT	_	18	punct	ålvkarleby	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	20
+,	,-u	Z	U	PUNCT	_	15	punct	ålvkarleby	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	18
+*	*-u	Z	U	PUNCT	_	16	punct	ålvkarleby	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	18
 <g/>
-5.10.1924	5.10.1924-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	19	nummod	ålvkarleby	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	20
-Ålvkarleby	ålvkarleby-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	20	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+5.10.1924	5.10.1924-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	17	nummod	ålvkarleby	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	18
+Ålvkarleby	ålvkarleby-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	18	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-,	,-u	Z	U	PUNCT	_	21	punct	Enebyberg	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	24
-†	†-u	Z	U	PUNCT	_	22	punct	Enebyberg	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	24
+,	,-u	Z	U	PUNCT	_	19	punct	Enebyberg	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22
+†	†-u	Z	U	PUNCT	_	20	punct	Enebyberg	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22
 <g/>
-4.11.1954	4.11.1954-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	23	nummod	Enebyberg	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	24
-Enebyberg	Enebyberg-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	24	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+4.11.1954	4.11.1954-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	21	nummod	Enebyberg	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22
+Enebyberg	Enebyberg-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-;	;-u	Z	U	PUNCT	_	25	punct	književnost	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	27
-švedska	švedski-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	26	amod	književnost	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	27
-književnost	književnost-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	27	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+;	;-u	Z	U	PUNCT	_	23	punct	književnost	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	25
+švedska	švedski-p	Agpfsn	Ppnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing	24	amod	književnost	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	25
+književnost	književnost-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	25	list	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-.	.-u	Z	U	PUNCT	_	28	punct	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+.	.-u	Z	U	PUNCT	_	26	punct	Dagerman	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 </s>
 </p>
 </text>
@@ -1046,23 +1038,19 @@ nervosus	nervosus-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	11	nmod	Ci
 <headword>
 Eberndorf	Eberndorf-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1	root	_	_	_	_	_	0
 </headword>
-[	[-u	Z	U	PUNCT	_	2	punct	éb	Xf	Nj	X	Foreign=Yes	3
+[	[-u	Z	U	PUNCT	_	2	punct	ébərndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	3
 <g/>
-éb	éb-n	Xf	Nj	X	Foreign=Yes	3	flat:name	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+ébərndorf	ébərndorf-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	3	flat:name	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-ə	ə-u	Z	U	PUNCT	_	4	punct	rndorf	Xf	Nj	X	Foreign=Yes	5
+]	]-u	Z	U	PUNCT	_	4	punct	ébərndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	3
 <g/>
-rndorf	rndorf-n	Xf	Nj	X	Foreign=Yes	5	appos	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-<g/>
-]	]-u	Z	U	PUNCT	_	6	punct	rndorf	Xf	Nj	X	Foreign=Yes	5
-<g/>
-,	,-u	Z	U	PUNCT	_	7	punct	Dobrla	Npfsn	Slzei	PROPN	Case=Nom Gender=Fem Number=Sing	8
+,	,-u	Z	U	PUNCT	_	5	punct	Dobrla	Npfsn	Slzei	PROPN	Case=Nom Gender=Fem Number=Sing	6
 <name type="LOC">
-Dobrla	Dobrla-s	Npfsn	Slzei	PROPN	Case=Nom Gender=Fem Number=Sing	8	list	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-vas	vas-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	9	appos	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+Dobrla	Dobrla-s	Npfsn	Slzei	PROPN	Case=Nom Gender=Fem Number=Sing	6	conj	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+vas	vas-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	7	appos	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
 </name>
-.	.-u	Z	U	PUNCT	_	10	punct	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+.	.-u	Z	U	PUNCT	_	8	punct	Eberndorf	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 </s>
 </p>
 </text>
@@ -1313,72 +1301,70 @@ Arc	Arc-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	76	conj	Joan	Npfsn	
 <p>
 <s>
 <headword>
+<name type="MISC">
 Gajdusek	Gajdusek-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1	root	_	_	_	_	_	0
 </headword>
-[	[-u	Z	U	PUNCT	_	2	punct	gejdús	Xf	Nj	X	Foreign=Yes	3
+[	[-u	Z	U	PUNCT	_	2	punct	gejdúsək	Xf	Nj	X	Foreign=Yes	3
 <g/>
-gejdús	gejdús-n	Xf	Nj	X	Foreign=Yes	3	appos	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+gejdúsək	gejdúsək-n	Xf	Nj	X	Foreign=Yes	3	appos	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-ə	ə-u	Z	U	PUNCT	_	4	punct	k	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
+]	]-u	Z	U	PUNCT	_	4	punct	gejdúsək	Xf	Nj	X	Foreign=Yes	3
 <g/>
-k	k-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5	appos	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-<g/>
-]	]-u	Z	U	PUNCT	_	6	punct	k	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
-<g/>
-,	,-u	Z	U	PUNCT	_	7	punct	Daniel	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	8
+</name>
+,	,-u	Z	U	PUNCT	_	5	punct	Daniel	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6
 <name type="PER">
-Daniel	Daniel-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	8	list	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-Carleton	Carleton-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	9	flat:name	Daniel	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	8
+Daniel	Daniel-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6	list	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+Carleton	Carleton-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	7	flat:name	Daniel	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	10	punct	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13
-ameriški	ameriški-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	11	amod	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13
-otroški	otroški-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	12	amod	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13
-zdravnik	zdravnik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13	list	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-in	in-v	Cc	Vp	CCONJ	_	14	cc	virolog	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	15
-virolog	virolog-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	15	conj	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13
+,	,-u	Z	U	PUNCT	_	8	punct	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	11
+<name type="MISC">
+ameriški	ameriški-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	9	amod	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	11
+otroški	otroški-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	10	amod	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	11
+zdravnik	zdravnik-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	11	list	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+in	in-v	Cc	Vp	CCONJ	_	12	cc	virolog	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13
+virolog	virolog-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	13	conj	zdravnik	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	11
 <g/>
-,	,-u	Z	U	PUNCT	_	16	punct	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
-*	*-u	Z	U	PUNCT	_	17	punct	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
+,	,-u	Z	U	PUNCT	_	14	punct	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	17
+*	*-u	Z	U	PUNCT	_	15	punct	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	17
 <g/>
-9.9.1923	9.9.1923-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	18	nummod	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
+9.9.1923	9.9.1923-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	16	nummod	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	17
+Yonkers	Yonkers-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	17	list	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+</name>
+(	(-u	Z	U	PUNCT	_	18	punct	NY	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
+<g/>
 <name type="ORG">
-Yonkers	Yonkers-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19	list	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-</name>
-(	(-u	Z	U	PUNCT	_	20	punct	NY	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	21
-<g/>
-<name type="LOC">
-NY	NY-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	21	appos	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
+NY	NY-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19	appos	Yonkers	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	17
 <g/>
 </name>
-)	)-u	Z	U	PUNCT	_	22	punct	NY	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	21
+)	)-u	Z	U	PUNCT	_	20	punct	NY	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
 <g/>
-;	;-u	Z	U	PUNCT	_	23	punct	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26
-1976	1976-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	24	nummod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26
+;	;-u	Z	U	PUNCT	_	21	punct	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24
+1976	1976-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	22	nummod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24
 <name type="ORG">
-Nobelova	Nobelov-p	Aspfsn	Psnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing Poss=Yes	25	amod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26
-nagrada	nagrada-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26	appos	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-za	za-d	Sa	Dt	ADP	Case=Acc	27	case	medicina	Ncfsa	Sozet	NOUN	Case=Acc Gender=Fem Number=Sing	28
-medicino	medicina-s	Ncfsa	Sozet	NOUN	Case=Acc Gender=Fem Number=Sing	28	nmod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26
-skupaj	skupaj-r	Rgp	Rsn	ADV	Degree=Pos	29	advmod	b.	Y	O	X	Abbr=Yes	31
+Nobelova	Nobelov-p	Aspfsn	Psnzei	ADJ	Case=Nom Degree=Pos Gender=Fem Number=Sing Poss=Yes	23	amod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24
+nagrada	nagrada-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24	appos	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+za	za-d	Sa	Dt	ADP	Case=Acc	25	case	medicina	Ncfsa	Sozet	NOUN	Case=Acc Gender=Fem Number=Sing	26
+medicino	medicina-s	Ncfsa	Sozet	NOUN	Case=Acc Gender=Fem Number=Sing	26	nmod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24
+skupaj	skupaj-r	Rgp	Rsn	ADV	Degree=Pos	27	advmod	b.	Y	O	X	Abbr=Yes	29
 </name>
-z	z-d	Si	Do	ADP	Case=Ins	30	case	b.	Y	O	X	Abbr=Yes	31
+z	z-d	Si	Do	ADP	Case=Ins	28	case	b.	Y	O	X	Abbr=Yes	29
 <name type="PER">
-B.	b.-o	Y	O	X	Abbr=Yes	31	nmod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26
-S.	s.-o	Y	O	X	Abbr=Yes	32	flat:name	b.	Y	O	X	Abbr=Yes	31
-Blumbergom	Blumberg-s	Npmsi	Slmeo	PROPN	Case=Ins Gender=Masc Number=Sing	33	flat:name	b.	Y	O	X	Abbr=Yes	31
+B.	b.-o	Y	O	X	Abbr=Yes	29	nmod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24
+S.	s.-o	Y	O	X	Abbr=Yes	30	flat:name	b.	Y	O	X	Abbr=Yes	29
+Blumbergom	Blumberg-s	Npmsi	Slmeo	PROPN	Case=Ins Gender=Masc Number=Sing	31	flat:name	b.	Y	O	X	Abbr=Yes	29
 </name>
-za	za-d	Sa	Dt	ADP	Case=Acc	34	case	odkritje	Ncnsa	Soset	NOUN	Case=Acc Gender=Neut Number=Sing	35
-odkritje	odkritje-s	Ncnsa	Soset	NOUN	Case=Acc Gender=Neut Number=Sing	35	nmod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	26
-novih	nov-p	Agpmpg	Ppnmmr	ADJ	Case=Gen Degree=Pos Gender=Masc Number=Plur	36	amod	mehanizem	Ncmpg	Sommr	NOUN	Case=Gen Gender=Masc Number=Plur	37
-mehanizmov	mehanizem-s	Ncmpg	Sommr	NOUN	Case=Gen Gender=Masc Number=Plur	37	nmod	odkritje	Ncnsa	Soset	NOUN	Case=Acc Gender=Neut Number=Sing	35
-nastajanja	nastajanje-s	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	38	nmod	mehanizem	Ncmpg	Sommr	NOUN	Case=Gen Gender=Masc Number=Plur	37
-in	in-v	Cc	Vp	CCONJ	_	39	cc	širjenje	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	40
-širjenja	širjenje-s	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	40	conj	nastajanje	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	38
-infekcijskih	infekcijski-p	Agpfpg	Ppnzmr	ADJ	Case=Gen Degree=Pos Gender=Fem Number=Plur	41	amod	bolezen	Ncfpg	Sozmr	NOUN	Case=Gen Gender=Fem Number=Plur	42
-bolezni	bolezen-s	Ncfpg	Sozmr	NOUN	Case=Gen Gender=Fem Number=Plur	42	nmod	širjenje	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	40
+za	za-d	Sa	Dt	ADP	Case=Acc	32	case	odkritje	Ncnsa	Soset	NOUN	Case=Acc Gender=Neut Number=Sing	33
+odkritje	odkritje-s	Ncnsa	Soset	NOUN	Case=Acc Gender=Neut Number=Sing	33	nmod	nagrada	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	24
+novih	nov-p	Agpmpg	Ppnmmr	ADJ	Case=Gen Degree=Pos Gender=Masc Number=Plur	34	amod	mehanizem	Ncmpg	Sommr	NOUN	Case=Gen Gender=Masc Number=Plur	35
+mehanizmov	mehanizem-s	Ncmpg	Sommr	NOUN	Case=Gen Gender=Masc Number=Plur	35	nmod	odkritje	Ncnsa	Soset	NOUN	Case=Acc Gender=Neut Number=Sing	33
+nastajanja	nastajanje-s	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	36	nmod	mehanizem	Ncmpg	Sommr	NOUN	Case=Gen Gender=Masc Number=Plur	35
+in	in-v	Cc	Vp	CCONJ	_	37	cc	širjenje	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	38
+širjenja	širjenje-s	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	38	conj	nastajanje	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	36
+infekcijskih	infekcijski-p	Agpfpg	Ppnzmr	ADJ	Case=Gen Degree=Pos Gender=Fem Number=Plur	39	amod	bolezen	Ncfpg	Sozmr	NOUN	Case=Gen Gender=Fem Number=Plur	40
+bolezni	bolezen-s	Ncfpg	Sozmr	NOUN	Case=Gen Gender=Fem Number=Plur	40	nmod	širjenje	Ncnsg	Soser	NOUN	Case=Gen Gender=Neut Number=Sing	38
 <g/>
-.	.-u	Z	U	PUNCT	_	43	punct	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+.	.-u	Z	U	PUNCT	_	41	punct	Gajdusek	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 </s>
 </p>
 </text>
@@ -1822,40 +1808,34 @@ Author	Author-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1	root	_	_	_	
 <name type="MISC">
 Hurt	Hurt-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1	root	_	_	_	_	_	0
 </headword>
-[	[-u	Z	U	PUNCT	_	2	punct	h	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	3
+[	[-u	Z	U	PUNCT	_	2	punct	hə́rt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	3
 <g/>
-h	h-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	3	conj	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+hə́rt	hə́rt-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	3	flat:name	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-ə	ə-u	Z	U	PUNCT	_	4	punct	rt	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	6
-<g/>
-́	́-u	Z	U	PUNCT	_	5	punct	rt	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	6
-<g/>
-rt	rt-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	6	list	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
-<g/>
-]	]-u	Z	U	PUNCT	_	7	punct	rt	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	6
+]	]-u	Z	U	PUNCT	_	4	punct	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	8	punct	William	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	9
+,	,-u	Z	U	PUNCT	_	5	punct	William	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6
 <name type="PER">
-William	William-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	9	list	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+William	William-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	6	list	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	10	punct	igralec	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	15
-ameriški	ameriški-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	11	amod	igralec	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	15
-filmski	filmski-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	12	amod	igralec	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	15
-in	in-v	Cc	Vp	CCONJ	_	13	cc	gledališki	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	14
-gledališki	gledališki-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	14	conj	filmski	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	12
-igralec	igralec-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	15	appos	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+,	,-u	Z	U	PUNCT	_	7	punct	igralec	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12
+ameriški	ameriški-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	8	amod	igralec	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12
+filmski	filmski-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	9	amod	igralec	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12
+in	in-v	Cc	Vp	CCONJ	_	10	cc	gledališki	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	11
+gledališki	gledališki-p	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	11	conj	filmski	Agpmsny	Ppnmeid	ADJ	Case=Nom Definite=Def Degree=Pos Gender=Masc Number=Sing	9
+igralec	igralec-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	12	appos	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-,	,-u	Z	U	PUNCT	_	16	punct	Washington	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
-*	*-u	Z	U	PUNCT	_	17	punct	Washington	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
+,	,-u	Z	U	PUNCT	_	13	punct	Washington	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	16
+*	*-u	Z	U	PUNCT	_	14	punct	Washington	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	16
 <g/>
-20.3.1950	20.3.1950-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	18	nummod	Washington	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19
+20.3.1950	20.3.1950-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	15	nummod	Washington	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	16
 <name type="LOC">
-Washington	Washington-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	19	list	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+Washington	Washington-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	16	list	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
 </name>
-.	.-u	Z	U	PUNCT	_	20	punct	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
+.	.-u	Z	U	PUNCT	_	17	punct	Hurt	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	1
 </s>
 <s>
 Filmi	film-s	Ncmpn	Sommi	NOUN	Case=Nom Gender=Masc Number=Plur	1	root	_	_	_	_	_	0
@@ -2007,35 +1987,31 @@ jasperware	jasperware-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	1	root
 <g/>
 angleško	angleško-r	Rgp	Rsn	ADV	Degree=Pos	3	advmod	jasperware	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-,	,-u	Z	U	PUNCT	_	4	punct	džésp	Xf	Nj	X	Foreign=Yes	5
-džésp	džésp-n	Xf	Nj	X	Foreign=Yes	5	appos	angleško	Rgp	Rsn	ADV	Degree=Pos	3
+,	,-u	Z	U	PUNCT	_	4	punct	džéspərver	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
+džéspərver	džéspərver-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5	conj	angleško	Rgp	Rsn	ADV	Degree=Pos	3
 <g/>
-ə	ə-u	Z	U	PUNCT	_	6	punct	džésp	Xf	Nj	X	Foreign=Yes	5
+]	]-u	Z	U	PUNCT	_	6	punct	džéspərver	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	5
 <g/>
-rver	rver-n	Xf	Nj	X	Foreign=Yes	7	flat:foreign	džésp	Xf	Nj	X	Foreign=Yes	5
+,	,-u	Z	U	PUNCT	_	7	punct	keramika	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	8
+keramika	keramika-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	8	list	jasperware	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	1
 <g/>
-]	]-u	Z	U	PUNCT	_	8	punct	džésp	Xf	Nj	X	Foreign=Yes	5
+,	,-u	Z	U	PUNCT	_	9	punct	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	12
+ki	ki-v	Cs	Vd	SCONJ	_	10	mark	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	12
+jo	on-z	Pp3fsa--y	Zotzet--k	PRON	Case=Acc Gender=Fem Number=Sing Person=3 PronType=Prs Variant=Short	11	obj	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	12
+izdeluje	izdelovati-g	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	12	acl	keramika	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	8
+podjetje	podjetje-s	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	13	nsubj	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	12
 <g/>
-,	,-u	Z	U	PUNCT	_	9	punct	keramika	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	10
-keramika	keramika-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	10	list	jasperware	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	1
-<g/>
-,	,-u	Z	U	PUNCT	_	11	punct	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	14
-ki	ki-v	Cs	Vd	SCONJ	_	12	mark	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	14
-jo	on-z	Pp3fsa--y	Zotzet--k	PRON	Case=Acc Gender=Fem Number=Sing Person=3 PronType=Prs Variant=Short	13	obj	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	14
-izdeluje	izdelovati-g	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	14	acl	keramika	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	10
-podjetje	podjetje-s	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	15	nsubj	izdelovati	Vmpr3s	Ggnste	VERB	Aspect=Imp Mood=Ind Number=Sing Person=3 Tense=Pres VerbForm=Fin	14
-<g/>
-,	,-u	Z	U	PUNCT	_	16	punct	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	20
-ki	ki-v	Cs	Vd	SCONJ	_	17	mark	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	20
-ga	on-z	Pp3msa--y	Zotmet--k	PRON	Case=Acc Gender=Masc Number=Sing Person=3 PronType=Prs Variant=Short	18	obj	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	20
-je	biti-g	Va-r3s-n	Gp-ste-n	AUX	Mood=Ind Number=Sing Person=3 Polarity=Pos Tense=Pres VerbForm=Fin	19	aux	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	20
-začel	začeti-g	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	20	acl	podjetje	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	15
+,	,-u	Z	U	PUNCT	_	14	punct	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	18
+ki	ki-v	Cs	Vd	SCONJ	_	15	mark	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	18
+ga	on-z	Pp3msa--y	Zotmet--k	PRON	Case=Acc Gender=Masc Number=Sing Person=3 PronType=Prs Variant=Short	16	obj	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	18
+je	biti-g	Va-r3s-n	Gp-ste-n	AUX	Mood=Ind Number=Sing Person=3 Polarity=Pos Tense=Pres VerbForm=Fin	17	aux	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	18
+začel	začeti-g	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	18	acl	podjetje	Ncnsn	Sosei	NOUN	Case=Nom Gender=Neut Number=Sing	13
 <name type="PER">
-J.	j.-o	Y	O	X	Abbr=Yes	21	nsubj	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	20
-Wedgwood	Wedgwood-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22	flat:name	j.	Y	O	X	Abbr=Yes	21
+J.	j.-o	Y	O	X	Abbr=Yes	19	nsubj	začeti	Vmep-sm	Ggdd-em	VERB	Aspect=Perf Gender=Masc Number=Sing VerbForm=Part	18
+Wedgwood	Wedgwood-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	20	flat:name	j.	Y	O	X	Abbr=Yes	19
 <g/>
 </name>
-.	.-u	Z	U	PUNCT	_	23	punct	jasperware	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	1
+.	.-u	Z	U	PUNCT	_	21	punct	jasperware	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	1
 </s>
 </p>
 </text>
@@ -5219,45 +5195,41 @@ observatorijem	observatorij-s	Ncmsi	Someo	NOUN	Case=Ins Gender=Masc Number=Sing	
 Mount	Mount-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2	root	_	_	_	_	_	0
 Wilson	Wilson-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	3	flat:name	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
 </name>
-[	[-u	Z	U	PUNCT	_	4	punct	máu	Xf	Nj	X	Foreign=Yes	5
+[	[-u	Z	U	PUNCT	_	4	punct	máu̯nt	Xf	Nj	X	Foreign=Yes	5
 <g/>
-máu	máu-n	Xf	Nj	X	Foreign=Yes	5	list	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
+máu̯nt	máu̯nt-n	Xf	Nj	X	Foreign=Yes	5	list	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
+vílson	vílson-s	Ncmsn	Somei	NOUN	Case=Nom Gender=Masc Number=Sing	6	nmod	máu̯nt	Xf	Nj	X	Foreign=Yes	5
 <g/>
-̯	̯-u	Z	U	PUNCT	_	6	flat:foreign	máu	Xf	Nj	X	Foreign=Yes	5
+]	]-u	Z	U	PUNCT	_	7	punct	máu̯nt	Xf	Nj	X	Foreign=Yes	5
 <g/>
-nt	nt-n	Xf	Nj	X	Foreign=Yes	7	flat:foreign	máu	Xf	Nj	X	Foreign=Yes	5
-vílson	vílson-n	Xf	Nj	X	Foreign=Yes	8	flat:foreign	máu	Xf	Nj	X	Foreign=Yes	5
+)	)-u	Z	U	PUNCT	_	8	punct	máu̯nt	Xf	Nj	X	Foreign=Yes	5
 <g/>
-]	]-u	Z	U	PUNCT	_	9	punct	máu	Xf	Nj	X	Foreign=Yes	5
+,	,-u	Z	U	PUNCT	_	9	punct	1	Mdc	Kag	NUM	NumForm=Digit NumType=Card	10
+1	1-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	10	nummod	gora	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	12
 <g/>
-)	)-u	Z	U	PUNCT	_	10	punct	máu	Xf	Nj	X	Foreign=Yes	5
-<g/>
-,	,-u	Z	U	PUNCT	_	11	punct	1	Mdc	Kag	NUM	NumForm=Digit NumType=Card	12
-1	1-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	12	nummod	gora	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	14
-<g/>
-)	)-u	Z	U	PUNCT	_	13	punct	1	Mdc	Kag	NUM	NumForm=Digit NumType=Card	12
-gora	gora-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	14	list	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
-v	v-d	Sl	Dm	ADP	Case=Loc	15	case	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	17
+)	)-u	Z	U	PUNCT	_	11	punct	1	Mdc	Kag	NUM	NumForm=Digit NumType=Card	10
+gora	gora-s	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	12	list	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
+v	v-d	Sl	Dm	ADP	Case=Loc	13	case	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	15
 <name type="LOC">
-Skalnem	skalen-p	Agpnsl	Ppnsem	ADJ	Case=Loc Degree=Pos Gender=Neut Number=Sing	16	amod	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	17
-gorovju	gorovje-s	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	17	nmod	gora	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	14
+Skalnem	skalen-p	Agpnsl	Ppnsem	ADJ	Case=Loc Degree=Pos Gender=Neut Number=Sing	14	amod	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	15
+gorovju	gorovje-s	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	15	nmod	gora	Ncfsn	Sozei	NOUN	Case=Nom Gender=Fem Number=Sing	12
 </name>
-v	v-d	Sl	Dm	ADP	Case=Loc	18	case	ZDA	Npfpl	Slzmm	PROPN	Case=Loc Gender=Fem Number=Plur	19
+v	v-d	Sl	Dm	ADP	Case=Loc	16	case	ZDA	Npfpl	Slzmm	PROPN	Case=Loc Gender=Fem Number=Plur	17
 <name type="LOC">
-ZDA	ZDA-s	Npfpl	Slzmm	PROPN	Case=Loc Gender=Fem Number=Plur	19	nmod	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	17
+ZDA	ZDA-s	Npfpl	Slzmm	PROPN	Case=Loc Gender=Fem Number=Plur	17	nmod	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	15
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	20	punct	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
-v	v-d	Sl	Dm	ADP	Case=Loc	21	case	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
-zvezni	zvezen-p	Agpfsl	Ppnzem	ADJ	Case=Loc Degree=Pos Gender=Fem Number=Sing	22	amod	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
-državi	država-s	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23	conj	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	17
+,	,-u	Z	U	PUNCT	_	18	punct	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
+v	v-d	Sl	Dm	ADP	Case=Loc	19	case	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
+zvezni	zvezen-p	Agpfsl	Ppnzem	ADJ	Case=Loc Degree=Pos Gender=Fem Number=Sing	20	amod	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
+državi	država-s	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21	conj	gorovje	Ncnsl	Sosem	NOUN	Case=Loc Gender=Neut Number=Sing	15
 <name type="LOC">
-Kolorado	Kolorado-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	24	nmod	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	23
+Kolorado	Kolorado-s	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	22	nmod	država	Ncfsl	Sozem	NOUN	Case=Loc Gender=Fem Number=Sing	21
 <g/>
 </name>
-,	,-u	Z	U	PUNCT	_	25	punct	4342	Mdc	Kag	NUM	NumForm=Digit NumType=Card	26
-4342	4342-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	26	list	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
-m.	m.-o	Y	O	X	Abbr=Yes	27	flat	4342	Mdc	Kag	NUM	NumForm=Digit NumType=Card	26
+,	,-u	Z	U	PUNCT	_	23	punct	4342	Mdc	Kag	NUM	NumForm=Digit NumType=Card	24
+4342	4342-k	Mdc	Kag	NUM	NumForm=Digit NumType=Card	24	list	Mount	Npmsn	Slmei	PROPN	Case=Nom Gender=Masc Number=Sing	2
+m.	m.-o	Y	O	X	Abbr=Yes	25	flat	4342	Mdc	Kag	NUM	NumForm=Digit NumType=Card	24
 </s>
 </p>
 </text>
