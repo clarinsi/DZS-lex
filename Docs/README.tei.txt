@@ -5,8 +5,8 @@
                              http://hdl.handle.net/11356/2332
 
 This directory contains the TEI-encoded DZS-lex 1.0 encyclopedia. It was automatcially 
-converted from the source digital format used for the CD-ROM edition. This directory
-contains the following files:
+converted from the source digital "KNAUR" format used for the CD-ROM edition.
+This directory contains the following files:
 
 - DZS-lex.xml: Root XML/TEI with teiHeader, which XIncludes two files:
 - DZS-lex.front.xml: Introductory matter

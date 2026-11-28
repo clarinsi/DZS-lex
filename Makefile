@@ -84,7 +84,7 @@ conll:
 	Scripts/merge-conllu.pl Lexicon/DZS-lex.meta.tmp < Lexicon/DZS-lex.bare.conllu > Lexicon/DZS-lex.conllu
 	rm Lexicon/DZS-lex.bare.conllu Lexicon/DZS-lex.meta.tmp
 ana:
-	${python} Scripts/anno.py < Lexicon/DZS-lex.txt > Lexicon/DZS-lex.bare.conllu
+	${venv}; python Scripts/anno.py < Lexicon/DZS-lex.txt > Lexicon/DZS-lex.bare.conllu
 	rm Lexicon/DZS-lex.txt
 tei2txt:
 	$s -xsl:Scripts/tei2txt.xsl Lexicon/DZS-lex.body.xml > Lexicon/DZS-lex.txt
