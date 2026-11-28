@@ -30,8 +30,9 @@ The repository contains the following directories:
 * [TEI directory](TEI/) contains the TEI ODD and derived RelaxNG schema for validation and documentatin of the
   derived TEI lexicon encoding.
 * [Lexicon directory](Lexicon/) is meant to contain the complete source and all the files derived from the source.
-  Given their size, the contents are gitignored but, once finished, will be deposited in the
-  [CLARIN.SI repository](https://www.clarin.si/repository/xmlui/).
+  Given their size, the contents are gitignored but are available in the
+  [CLARIN.SI repository](https://www.clarin.si/repository/xmlui/) under
+  [http://hdl.handle.net/11356/2332](http://hdl.handle.net/11356/2332).
 
 References:
 
